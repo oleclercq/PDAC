@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfab export="zip" export_file="D14T10038-7-5-F-DFAB_Carte_interface_EX.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-5-EX/export" export_target="sous-ensemble" name="Carte_Interface_EX" ref="D14T10038-7-5" sousensble="oui">
+ <document chapeau="0" desription="D14T10038-7-5-F-DFAB_Carte_Interface EX.pdf" file="" ref="D14T10038-7-5" titre="DFAB_Carte_Interface EX" type="dfab" version="F">
+  <call ref="D14T10038-7-1" titre="Dossier d'assemblage PCB." version="C"/>
+  <call ref="D14T10038-7-13" titre="Plan d’équipement EX" version="D"/>
+  <call ref="D14T10038-7-50" titre="BOM Carte Interface EX" version="F"/>
+  <call ref="D14T10038-7-17" titre="Plan Epargne – Tropicalisation" version="C"/>
+  <call ref="D17T10015-9-1" suivi="non" titre="Banc de test, Manuel Opérateur." version="A"/>
+ </document>
+ <document chapeau="0" desription="D14T10038-7-50-F-BOM carte Interface EX.xlsx" file="" ref="D14T10038-7-50" titre="BOM carte Interface EX" type="bom" version="F">
+  <call ref="D14T10038-7-1" suivi="oui" titre="PCB Carte Interface" version="C"/>
+  <call ref="D24T10002-7" suivi="oui" titre="Carte Filtrage" version="B"/>
+ </document>
+ <document chapeau="0" desription="D14T10038-7-13-C-PET-EX.PDF" file="" ref="D14T10038-7-13" titre="Plan d’équipement EX" type="plan" version="D"/>
+ <document chapeau="0" desription="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" file="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" ref="D14T10038-7-17" titre="Epargne de tropicalisation EX" type="plan" version="C"/>
+</dfab>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab name="Cable plat" ref="D14T10041-7-10" sousensble="oui">
+ <document chapeau="oui" desription="D14T10041-7-10-A Kit cable plat.xlsx" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" ref="D14T10041-7-10" titre="Câble carte Interface &lt;=> UC Phoenix" type="PDF" version="A"/>
+</dfab>

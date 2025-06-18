@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab name="Faconnage charnière" ref="D14T10041-7-11" sousensble="oui">
+ <document chapeau="oui" desription="D14T10041-7-11-A Faconnage charniere PI.pdf" file="D14T10041-7-11-A Faconnage charniere PI.pdf" ref="D14T10041-7-11" titre="Faconnage charniere PI" type="procedure" version="A"/>
+</dfab>

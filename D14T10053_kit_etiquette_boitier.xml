@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab name="Etiquettes boitier" ref="D14T10053" sousensble="oui" version="">
+ <document chapeau="oui" desription="D14T10053-7-3-A0-etiquette_laterale_demi_format.pdf" file="z" ref="D14T10053-7-3" titre="Etiquette_laterale_demi_format.pdf" type="zz" version="A0"/>
+ <document chapeau="0" desription="A vignette haute - logo couvercle.pdf" file="" ref="D14T10053-7-2" titre="Vignette Haute - Logo Couvercle" type="" version="A"/>
+</dfab>

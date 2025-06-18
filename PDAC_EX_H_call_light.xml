@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab export="zip" export_file="D14T10083-7-H-DFAB-PDAC-EX.zip" export_src="D14T10083 - Phoenix-EX/D14T10083-7-Fabrication/export" export_target="" name="PDAC_EX" ref="D14T10083" type="product" version="H">
+ <document chapeau="oui" desription="D14T10083-7-H-DFAB-Phoenix-EX.pdf" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" ref="D14T10083-7" titre="DFAB-Phoenix-EX" type="dfab" version="H">
+  <call desription="" ref="D14T10083-7-1" suivi="oui" titre="BOM Phoenix-EX" version="H"/>
+  <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>
+  <call desription="" ref="D14T10041-7-7" suivi="oui" titre="Phoenix - Procédure d'assemblage - Châssis Intérieur" version="D"/>
+  <call desription="" ref="D17T10016-9-1" suivi="non" titre="Plan Equipement" version="D"/>
+  <call desription="" ref="D14T10083-7-3" suivi="oui" titre="Actions_contrôles_Post_Test_EMS" version="B"/>
+ </document>
+ <document chapeau="0" desription="D14T10083-7-1-H Phoenix-EX.xlsx" file="" ref="D14T10083-7-1" titre="BOM Phoenix-EX" type="bom" version="H">
+  <call ref="D14T10038-7-5" suivi="oui" titre="Kit carte Interface EX" version="F"/>
+  <call ref="D14T10041-7-1" suivi="oui" titre="Kit corps de boitier" version="D1"/>
+  <call ref="D14T10041-7-2" suivi="oui" titre="Kit couvercle boitier" version="C1"/>
+  <call ref="D14T10041-7-3" suivi="oui" titre="Kit chassis intérieur NON PV" version="D"/>
+  <call ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="A"/>
+  <call ref="D14T10035-9-5" suivi="oui" titre="Phoenix Manuel d'installation Rapide" version="G7"/>
+ </document>
+ <document chapeau="0" desription="D14T10083-7-3-B-Phoenix-EX-Actions_controles_Post_Test_EMS.pdf" file="" ref="D14T10083-7-3" titre="Actions_controles_Post_Test_EMS" type="procedure" version="B"/>
+</dfab>

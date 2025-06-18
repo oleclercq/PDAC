@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfab export="zip" export_file="D14T10039-7-E-DFAB Capteur champ E.zip" export_src="D14T10039 - Capteur champ E/D14T10039-7 Fabrication/export" export_target="sous-enemble" name="Capteur Champ E" ref="D14T10039" sousensble="oui">
+ <document chapeau="0" desription="" file="D14T10039-7-E-FAB Capteur champ E.pdf" ref="D14T10039-7" titre="D-FAB Capteur champ E" type="dfab" version="E">
+  <call ref="D14T10039-7-2" suivi="oui" titre="Plan d'Equipement capteur de champ E" version="C"/>
+  <call ref="D14T10039-7-3" suivi="oui" titre="BOM capteur de champ E" version="D"/>
+ </document>
+ <document chapeau="0" desription="D14T10039-7-3-D-Kit Bom Cpt champ E.xlsx" file="" ref="D14T10039-7-3" titre="BOM Capteur champ E" type="bom" version="D">
+  <call ref="D14T10039-7-1" suivi="oui" titre="PCB Capteur de champ E" version="C"/>
+ </document>
+ <document chapeau="0" desription="D14T10039-7-1-C-Circuit imprime.zip" file="" ref="D14T10039-7-1" titre="PCB Capteur de champ E" type="plan" version="C"/>
+ <document chapeau="0" desription="D14T10039-7-2-C-Equipement.zip" file="" ref="D14T10039-7-2" titre="Plan Equipement" type="plan" version="C"/>
+</dfab>

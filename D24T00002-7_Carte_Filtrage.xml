@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfab export="zip" export_file="D24T00002-7-B-DFAB_CarteFiltre.zip" export_src="D24T10002 - Carte filtrage/D24T10002-7-Fabrication/export" export_target="sous-enemble" name="Carte_Filtrage" ref="D24T00002-7" sousensble="oui">
+ <document chapeau="0" desription="D24T10002-7-1-B-PC1.pdf" file="" ref="D24T10002-7" titre="D-FAB Carte Filtrage" type="dfab" version="B">
+  <call ref="D24T10002-7-2" suivi="oui" titre="Dossier d'assemblage PCB" version="B"/>
+  <call ref="D24T10002-7-3" suivi="oui" titre="BOM Carte Filtrage" version="B1"/>
+ </document>
+ <document chapeau="0" desription="D24T10002-7-3-B1-BOM.XLS" file="" ref="D24T10002-7-3" titre="BOM Carte Filtrage" type="bom" version="B1">
+  <call ref="D24T10002-7-1" suivi="oui" titre="PCB Carte Filtrage" version="B"/>
+ </document>
+ <document chapeau="0" desription="D24T10002-7-1-B.zip" file="" ref="D24T10002-7-1" titre="PCB Carte Filtrage" type="plan" version="B"/>
+ <document chapeau="0" desription="D24T10002-7-2-B.zip" file="" ref="D24T10002-7-2" titre="Dossier d'assemblage PCB" type="plan" version="B"/>
+</dfab>

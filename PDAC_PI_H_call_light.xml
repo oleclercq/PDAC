@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab export="zip" export_file="D14T10081-7-H-DFAB-PDAC-PI.zip" export_src="D14T10081 - Phoenix-PI/D14T10081-7-Fabrication/export" export_target="sous-ensemble" name="PDAC_PI" ref="D14T10081-7" type="product" version="H">
+ <document chapeau="oui" desription="Dossier de FAB" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" name="DFAB-Phoenix-PI" ref="D14T10081-7" type="dfab" version="H">
+  <call desription="" name="BOM Phoenix-PI" ref="D14T10081-7-1" version="H"/>
+  <call desription="" name="Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>
+  <call desription="" name="Procédure d'assemblage - Châssis&#xa;Intérieur" ref="D14T10041-7-7" version="C"/>
+  <call desription="" name="Procédure d'assemblage - Support Pile" ref="D14T10041-7-9" version="B"/>
+  <call desription="" name="Façonnage charnière PI" ref="D14T10041-7-11" version="A"/>
+  <call desription="" file="" name="Banc de test - Manuel d'installation et&#xa;d'utilisation" ref="D17T10016-9-1" suivi="oui" version="D"/>
+  <call desription="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10081-7-3" version="B"/>
+ </document>
+ <document desription="Nomenclature" file="D14T10081-7-1-H Phoenix-PI.xlsx" name="BOM-Phoenix-PI" ref="D14T10081-7-1" type="bom" version="H">
+  <call desription="" name="Kit carte Interface (4-Pile)" ref="D14T10038-7-4" sousensemble="kit_carte_interface.xml" version="F"/>
+  <call desription="" name="Kit corps de boitier" ref="D14T10041-7-1" sousensemble="kit_boitier_corps.xml" version="D1"/>
+  <call desription="" name="Kit couvercle boitier" ref="D14T10041-7-2" sousensemble="kit_boitier_couvercle.xml" version="C1"/>
+  <call desription="" name="Kit chassis intérieur" ref="D14T10041-7-3" sousensemble="kit_chassis_interieur.xml" version="D"/>
+  <call desription="" name="Kit support pile câblé" ref="D14T10041-7-9" sousensemble="kit_support_pile.xml" version="B"/>
+  <call desription="" name="Phoenix Manuel d'installation Rapide" ref="D14T10035-9-5" version="G7"/>
+ </document>
+ <document desription="" file="D14T10081-7-3-B-Phoenix-PI - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10081-7-3" type="procedure" version="B">
+  <call file="File" name="sous procedure" ref="Ref" suivi="oui" version="Version"/>
+ </document>
+ <document desription="" file="D14T10081-7-3-B-Phoenix-PI - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10081-7-3" type="plan" version="B"/>
+</dfab>

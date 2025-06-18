@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab export="zip" export_file="D14T10082-7-G-DFAB-PDAC-PV.zip" export_src="D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/export" export_target="" name="PDAC_PV" ref="D14T10082" type="product" version="G">
+ <document chapeau="oui" desription="D14T10082-7-G-FAB-Phoenix-PV.pdf" file="D14T10082-7-G-FAB-Phoenix-PV.pdf" ref="D14T10082-7" titre="DFAB-Phoenix-PV" type="dfab" version="G">
+  <call desription="" ref="D14T10082-7-1" suivi="oui" titre="BOM Phoenix-PV" version="G"/>
+  <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>
+  <call desription="" ref="D14T10041-7-8" suivi="oui" titre="Phoenix - Procédure d'assemblage - Châssis Intérieur PV" version="B"/>
+  <call desription="" ref="D17T10016-9-1" suivi="non" titre="Plan Equipement" version="D"/>
+  <call desription="" ref="D14T10082-7-3" suivi="oui" titre="Actions_contrôles_Post_Test_EMS" version="A"/>
+ </document>
+ <document chapeau="0" desription="D14T10082-7-1-G -BOM-Phoenix-PV.xlsx" file="" ref="D14T10082-7-1" titre="BOM Phoenix-PV" type="bom" version="G">
+  <call ref="D14T10038-7-3" suivi="oui" titre="Kit carte Interface PV" version="F"/>
+  <call ref="D14T10041-7-1" suivi="oui" titre="Kit corps de boitier" version="D1"/>
+  <call ref="D14T10041-7-2" suivi="oui" titre="Kit couvercle boitier" version="C1"/>
+  <call ref="D14T10041-7-4" suivi="oui" titre="Kit chassis intérieur PV" version="C"/>
+  <call ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="A"/>
+  <call ref="D14T10035-9-5" suivi="oui" titre="Phoenix Manuel d'installation Rapide A AJOUTER" version="G7"/>
+ </document>
+ <document chapeau="0" desription="D14T10082-7-3-A-Phoenix-PV-Actions_controles_Post_Test_EMS.pdf" file="D14T10082-7-3-A-Phoenix-PV-Actions_controles_Post_Test_EMS.pdf" ref="D14T10082-7-3" titre="Actions_controles_Post_Test_EMS" type="procedure" version="A"/>
+</dfab>

@@ -1,9 +1,9 @@
 <files>
- <file name="PDAC_PI_H_call_light.xml"/>
- <file name="PDAC_PV_B_call_light.xml"/>
- <file name="PDAC_EX_H_call_light.xml"/>
- <file name="PDAC_PIR_B_call_light.xml"/>
- <file name="PDAC_PVR_B_call_light.xml"/>
+ <file name="PDAC_PI.xml"/>
+ <file name="PDAC_PV.xml"/>
+ <file name="PDAC_EX.xml"/>
+ <file name="PDAC_PIR.xml"/>
+ <file name="PDAC_PVR.xml"/>
  <file name="D14T10035_MIR_Phoenix.xml"/>
  <file name="D14T10036_carte_uc.xml"/>
  <file name="D14T10038-7-3-Carte_Interface_PV.xml"/>

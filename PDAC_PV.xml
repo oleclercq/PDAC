@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10082-7-G-DFAB-PDAC-PV.zip" export_src="D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/export" export_target="" name="PDAC_PV" ref="D14T10082" type="product" version="G">
+<dfab export="zip" export_file="D14T10082-7-G-DFAB-PDAC-PV.zip" export_src="D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/export" export_target="" name="PDAC_PV" ref="D14T10082-7" type="product" version="G">
  <document chapeau="oui" desription="D14T10082-7-G-FAB-Phoenix-PV.pdf" file="D14T10082-7-G-FAB-Phoenix-PV.pdf" ref="D14T10082-7" titre="DFAB-Phoenix-PV" type="dfab" version="G">
   <call desription="" ref="D14T10082-7-1" suivi="oui" titre="BOM Phoenix-PV" version="G"/>
   <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10083-7-H-DFAB-PDAC-EX.zip" export_src="D14T10083 - Phoenix-EX/D14T10083-7-Fabrication/export" export_target="" name="PDAC_EX" ref="D14T10083" type="product" version="H">
+<dfab export="zip" export_file="D14T10083-7-H-DFAB-PDAC-EX.zip" export_src="D14T10083 - Phoenix-EX/D14T10083-7-Fabrication/export" export_target="" name="PDAC_EX" ref="D14T10083-7" type="product" version="H">
  <document chapeau="oui" desription="D14T10083-7-H-DFAB-Phoenix-EX.pdf" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" ref="D14T10083-7" titre="DFAB-Phoenix-EX" type="dfab" version="H">
   <call desription="" ref="D14T10083-7-1" suivi="oui" titre="BOM Phoenix-EX" version="H"/>
   <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab export="zip" export_file="D14T10038-7-1-C-Circuit imprime.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-PCB_commun/export" export_target="sous-ensemble" name="Carte Interface PCB Commun" ref="D14T10038-7-1" sousensble="oui">
+<dfab export="zip" export_file="D14T10038-7-1-C-Circuit-imprime.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-PCB_commun/export" export_target="sous-ensemble" name="Carte Interface PCB Commun" ref="D14T10038-7-1" sousensble="oui">
  <document chapeau="0" desription="D14T10038-7-1-C-Circuit imprime.zip" file="D14T10038-7-1-C-Circuit imprime.zip" ref="D14T10038-7-1" titre="PCB Carte Interface" type="plan" version="C"/>
  <document chapeau="0" desription="D14T10038-7-2-C-Plan d'Equipement.zip" file="D14T10038-7-2-C-Plan d'Equipement.zip" ref="D14T10038-7-2" titre="Plan d'Equipement" type="plan" version="C"/>
 </dfab>

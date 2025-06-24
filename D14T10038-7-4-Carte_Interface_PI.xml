@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab export="zip" export_file="D14T10038-7-4-F-DFAB Carte Interface PI.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-4-PI/export" export_target="sous-ensemble" name="Carte Interface PI" ref="D14T10038-7-4" sousensble="oui">
+<dfab export="zip" export_file="D14T10038-7-4-F-DFAB-Carte-Interface-PI.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-4-PI/export" export_target="sous-ensemble" name="Carte Interface PI" ref="D14T10038-7-4" sousensble="oui">
  <document chapeau="1" desription="D14T10038-7-4-F-DFAB_Carte_Interface PI.pdf" file="" ref="D14T10038-7-4" titre="DFAB Carte Interface PI" type="dfab" version="F">
   <call ref="D14T10038-7-2" suivi="oui" titre="Dossier d'assemblage PCB" version="C"/>
   <call ref="D14T10038-7-12" suivi="oui" titre="Plan d'Equipement Pi" version="D"/>

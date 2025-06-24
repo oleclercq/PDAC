@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10035-9-5-G7-MIR Phoenix.pdf" export_src="D14T10035 - Pdac - Pdat/D14T10035-9 - Guides/D14T10035-9-5 - MIR" export_target="sous-enemble" file="" name="MIR2" ref="D14T10035-9-5" sousensble="oui" version="">
+<dfab export="zip" export_file="D14T10035-9-5-G7-MIR-Phoenix.pdf" export_src="D14T10035 - Pdac - Pdat/D14T10035-9 - Guides/D14T10035-9-5 - MIR" export_target="sous-enemble" file="" name="MIR2" ref="D14T10035-9-5" sousensble="oui" version="">
  <document chapeau="oui" file="D14T10035-9-5-G7-MIR Phoenix.pdf" ref="D14T10035-9-5" titre="MANUEL D’INSTALLATION RAPIDE" type="procedure" version="G7"/>
 </dfab>

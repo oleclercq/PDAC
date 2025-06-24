@@ -12,8 +12,10 @@
  <file name="D14T10038-7-1-Carte_Interface_PCB_commun.xml"/>
  <file name="D14T10039_Capteur_champ_E.xml"/>
  <file name="D14T10040_Capteur_champ_B.xml"/>
- <file name="D14T10041_kit_boitier_corps.xml"/>
+ <file name="D14T10040_Capteur_champ_B-PV.xml"/>
+ <file name="D14T10041-7-1-kit_boitier_corps.xml"/>
  <file name="D14T10041-7-3-kit_chassis_interieur_non_PV.xml"/>
+ <file name="D14T10041-7-2-kit_couvercle.xml"/>
  <file name="D14T10041-7-4-kit_chassis_interieur_PV.xml"/>
  <file name="D14T10041-7-5-kit_support_pile.xml"/>
  <file name="D14T10041-7-10-kit_cable_plat.xml"/>

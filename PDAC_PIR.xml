@@ -6,16 +6,16 @@
   <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>
   <call desription="" ref="D14T10041-7-7" suivi="oui" titre="Phoenix - Procédure d'assemblage - Châssis Intérieur" version="C"/>
   <call desription="" ref="D14T10041-7-9" suivi="oui" titre="Procédure d'assemblage - Support Pile" version="B"/>
-  <call desription="" ref="D17T10041-7-11" suivi="oui" titre="Façonnage charnière PI" version="A"/>
+  <call desription="" file="" name="Façonnage charnière PI" ref="D14T10041-7-11" suivi="oui" titre="Façonnage charnière PI" version="A"/>
   <call desription="" ref="D17T10016-9-1" suivi="non" titre="Banc de test - Manuel d'installation et d'utilisation" version="B"/>
   <call desription="" ref="D14T10083-7-3" suivi="oui" titre="Actions_contrôles_Post_Test_EMS" version="B"/>
  </document>
  <document chapeau="0" desription="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" file="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" ref="D14T10084-7-1" titre="BOM Phoenix PI-R" type="bom" version="B2">
   <call ref="D14T100_" suivi="oui" titre="Kit carte Interface PI" version="Z"/>
   <call ref="D14T100_" suivi="oui" titre="Kit corps de boitier" version="Z"/>
-  <call ref="D14T100_" suivi="oui" titre="Kit couvercle boitier" version="Z"/>
+  <call file="A vérifier" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" titre="Kit couvercle boitier" version="C1"/>
   <call ref="D14T10041-7-3" suivi="oui" titre="Kit chassis intérieur NON PV" version="Z"/>
-  <call ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="Z"/>
+  <call file="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="AA"/>
   <call ref="D14T10035-9-5" suivi="oui" titre="Phoenix Manuel d'installation Rapide" version="G7"/>
  </document>
  <document chapeau="0" desription="D14T10084-7-3-A-Phoenix-PI_R - Actions_controles_Post_Test_EMS.pdf" file="" ref="D14T10084-7-3" titre="Actions_controles_Post_Test_EMS" type="procedure" version="A"/>

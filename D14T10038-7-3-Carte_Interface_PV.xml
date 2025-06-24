@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab export="zip" export_file="D14T00038-7-3-F-DFAF_Carte_Interface_PV.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T00038-7-3-PV/exports" export_target="sous-ensemble" name="Carte_Interface_PV" ref="D14T10038-7-3" sousensble="oui">
- <document chapeau="1" desription="D14T00038-7-3-F-DFAF_Carte_Interface_PV.pdf" file="" ref="D14T10038-7-3" titre="DFAB Carte Interface PV" type="dfab" version="F">
+ <document chapeau="1" desription="D14T00038-7-3-F-DFAF_Carte_Interface_PV.pdf" file="" name="DFAB Carte Interface PV" ref="D14T10038-7-3" titre="DFAB Carte Interface PV" type="dfab" version="F">
   <call ref="D14T10038-7-2" suivi="oui" titre="Dossier d'assemblage PCB" version="C"/>
   <call ref="D14T10038-7-14" suivi="oui" titre="Plan d'Equipement" version="D"/>
   <call ref="D14T10038-7-30" suivi="oui" titre="BOM Carte Interface PV" version="F"/>

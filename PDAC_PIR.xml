@@ -1,22 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" name="PDAC_PI-R" ref="D14T10084-7" type="product" version="B2">
- <document chapeau="oui" desription="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" file="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" ref="D14T10084-7-2" titre="DFAB-Phoenix-PI-R" type="dfab" version="B3">
-  <call desription="" ref="D14T10084-7-1" suivi="oui" titre="BOM Phoenix-PI-R" version="B2"/>
-  <call desription="" ref="D14T10041-7-6" titre="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>
-  <call desription="" ref="D14T10041-7-7" suivi="oui" titre="Phoenix - Procédure d'assemblage - Châssis Intérieur" version="C"/>
-  <call desription="" ref="D14T10041-7-9" suivi="oui" titre="Procédure d'assemblage - Support Pile" version="B"/>
-  <call desription="" file="" name="Façonnage charnière PI" ref="D14T10041-7-11" suivi="oui" titre="Façonnage charnière PI" version="A"/>
-  <call desription="" ref="D17T10016-9-1" suivi="non" titre="Banc de test - Manuel d'installation et d'utilisation" version="B"/>
-  <call desription="" ref="D14T10083-7-3" suivi="oui" titre="Actions_contrôles_Post_Test_EMS" version="B"/>
+<dfab export="non" export_file="" export_src="" export_target="" name="PDAC_PI-R" ref="D14T10084-7" type="product" version="C">
+ <document chapeau="oui" desription="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" file="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" name="DFAB-Phoenix-PI-R" ref="D14T10084-7-2" type="dfab" version="B3">
+  <call desription="" name="BOM Phoenix-PI-R" ref="D14T10084-7-1" suivi="oui" version="B2"/>
+  <call desription="" name="Phoenix - Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>
+  <call desription="" name="Phoenix - Procédure d'assemblage - Châssis Intérieur" ref="D14T10041-7-7" suivi="oui" version="C"/>
+  <call desription="" name="Procédure d'assemblage - Support Pile" ref="D14T10041-7-9" suivi="oui" version="B"/>
+  <call desription="" file="" name="Façonnage charnière PI" ref="D14T10041-7-11" suivi="oui" version="A"/>
+  <call desription="" name="Banc de test - Manuel d'installation et d'utilisation" ref="D17T10016-9-1" suivi="non" version="B"/>
+  <call desription="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10083-7-3" suivi="oui" version="B"/>
  </document>
- <document chapeau="0" desription="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" file="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" ref="D14T10084-7-1" titre="BOM Phoenix PI-R" type="bom" version="B2">
-  <call ref="D14T100_" suivi="oui" titre="Kit carte Interface PI" version="Z"/>
-  <call ref="D14T100_" suivi="oui" titre="Kit corps de boitier" version="Z"/>
-  <call file="A vérifier" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" titre="Kit couvercle boitier" version="C1"/>
-  <call file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" titre="Kit chassis intérieur NON PV" version="Z"/>
-  <call file="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="AA"/>
-  <call ref="D14T10035-9-5" suivi="oui" titre="Phoenix Manuel d'installation Rapide" version="G7"/>
+ <document chapeau="0" desription="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" file="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" name="BOM Phoenix PI-R" ref="D14T10084-7-1" type="bom" version="B2">
+  <call file="" name="Kit carte Interface PI" ref="D14T10038-7-4" suivi="oui" version="E"/>
+  <call file="" name="Kit corps de boitier" ref="D14T10041-7-1" suivi="oui" version="D"/>
+  <call file="" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" version="C"/>
+  <call file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" version="C"/>
+  <call file="" name="Kit support pile câblé" ref="D14T10041-7-5" suivi="oui" version="A"/>
+  <call file="" name="Kit Carte radio IOT" ref="D18T10004-7-4" suivi="oui" version="B"/>
  </document>
- <document chapeau="0" desription="D14T10084-7-3-A-Phoenix-PI_R - Actions_controles_Post_Test_EMS.pdf" file="" ref="D14T10084-7-3" titre="Actions_controles_Post_Test_EMS" type="procedure" version="A"/>
 </dfab>

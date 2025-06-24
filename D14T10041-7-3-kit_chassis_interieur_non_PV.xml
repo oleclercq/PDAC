@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab name="Chassis interieur NON PV" ref="D14T10041-7-3" sousensble="oui">
- <document chapeau="0" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur .pdf" name="Procédure d'assemblage - Chassis Interieur" ref="D14T10041-7-7" titre="Procédure d'assemblage - Chassis Interieur" type="dfab" version="C">
-  <call file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" titre="BOM Châssis intérieur NON PV" version="C"/>
+ <document chapeau="0" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur .pdf" name="Procédure d'assemblage - Chassis Interieur" ref="D14T10041-7-7" name="Procédure d'assemblage - Chassis Interieur" type="dfab" version="C">
+  <call file="" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" name="BOM Châssis intérieur NON PV" version="C" infobulle="Une version Superieur est en cours"/>
  </document>
- <document chapeau="0" desription="" file="D14T10041-7-3-D  Kit chassis interieur_NON_PV.xlsx" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" titre="BOM Châssis intérieur NON PV" type="bom" version="C">
-  <call file="" name="Kit carte UC/AFF, LED" ref="D14T10036-7-3" suivi="oui" titre="Kit carte UC/AFF, LED" version="E"/>
-  <call file="" infobulle="Pointe sur une BOM" name="Kit capteur de champ E" ref="D14T10039-7-3" suivi="oui" titre="Kit capteur champ E" version="C"/>
-  <call desription="" file="" name="Chassis intérieur ABS-PC" ref="D14T10046-3-1" suivi="oui" titre="Chassis intérieur ABS-PC" version="B"/>
-  <call file="" name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" titre="Capteur de champ B" version="I"/>
-  <call file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" titre="Sérigraphie face avant" version="F"/>
-  <call file="" name="Sérigraphie face avant" ref="D14T10053-7-6" suivi="oui" titre="D14T10053-7-6-F0 Sérigraphie face avant" version="F0"/>
+ <document chapeau="0" desription="" file="D14T10041-7-3-D  Kit chassis interieur_NON_PV.xlsx" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" name="BOM Châssis intérieur NON PV" type="bom" version="C">
+  <call file="" name="Kit carte UC/AFF, LED" ref="D14T10036-7-3" suivi="oui" name="Kit carte UC/AFF, LED" version="E"/>
+  <call file="" infobulle="Pointe sur une BOM" name="Kit capteur de champ E" ref="D14T10039-7-3" suivi="oui" name="Kit capteur champ E" version="C"/>
+  <call desription="" file="" name="Chassis intérieur ABS-PC" ref="D14T10046-3-1" suivi="oui" name="Chassis intérieur ABS-PC" version="B"/>
+  <call file="" name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" name="Capteur de champ B" version="I"/>
+  <call file="" name="Face Avant Masque" ref="D14T10053-7-1" suivi="oui" name="Sérigraphie face avant" version="F"/>
+  <call file="" name="Face Avant Sérigraphie" ref="D14T10053-7-6" suivi="oui" name="D14T10053-7-6-F0 Sérigraphie face avant" version="F0"/>
  </document>
 </dfab>

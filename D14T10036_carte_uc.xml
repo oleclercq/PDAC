@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="zip" export_file="D14T10036-7-E-DFAB-Carte-Uc.zip" export_src="D14T10036 - Carte UC Afficheur/D14T10036-7-Fabrication/export" export_target="sous-ensemble" name="Carte UC" ref="D14T10036" sousensble="oui" infobulle="nouvelle version en attente">
- <document chapeau="0" desription="" file="D14T10036-7-F-DFAB-Carte UC.pdf" name="DFAB-Carte UC.pdf" ref="D14T10036-7" titre="DFAB-Carte UC.pdf" type="dfab" version="E">
-  <call file="" name="Plan d’équipement" ref="D14T10036-7-2" suivi="oui" titre="Plan d’équipement" version="D"/>
-  <call file="" name="Plan de tropicalisation" ref="D14T10036-7-2-TRT" suivi="oui" titre="Plan de tropicalisation" version="D"/>
-  <call file="" name="Nomenclature" ref="D14T10036-7-3" suivi="oui" titre="Nomenclature" version="E"/>
-  <call ref="D14T10036-7-4" suivi="oui" titre="Procédure de programmation." version="A"/>
-  <call ref="D17T10014-9" suivi="non" titre="Banc de test unitaire" version="B"/>
+ <document chapeau="0" desription="" file="D14T10036-7-F-DFAB-Carte UC.pdf" name="DFAB-Carte UC.pdf" ref="D14T10036-7" name="DFAB-Carte UC.pdf" type="dfab" version="E">
+  <call file="" name="Plan d’équipement" ref="D14T10036-7-2" suivi="oui" name="Plan d’équipement" version="D"/>
+  <call file="" name="Plan de tropicalisation" ref="D14T10036-7-2-TRT" suivi="oui" name="Plan de tropicalisation" version="D"/>
+  <call file="" name="Nomenclature" ref="D14T10036-7-3" suivi="oui" name="Nomenclature" version="E"/>
+  <call ref="D14T10036-7-4" suivi="oui" name="Procédure de programmation." version="A"/>
+  <call ref="D17T10014-9" suivi="non" name="Banc de test unitaire" version="B"/>
  </document>
- <document chapeau="0" desription="" file="D14T10036-7-3-F Kit carte UC-AFF.xlsx" name="Bom Carte Uc" ref="D14T10036-7-3" titre="Bom Carte Uc" type="bom" version="E">
-  <call ref="D14T10036-7-1" suivi="oui" titre="PCB Carte UC" version="D"/>
-  <call ref="D14T10050-7-1" suivi="oui" titre="Bride Afficheur LCD" version="A"/>
+ <document chapeau="0" desription="" file="D14T10036-7-3-F Kit carte UC-AFF.xlsx" name="Bom Carte Uc" ref="D14T10036-7-3" name="Bom Carte Uc" type="bom" version="E">
+  <call ref="D14T10036-7-1" suivi="oui" name="PCB Carte UC" version="D"/>
+  <call ref="D14T10050-7-1" suivi="oui" name="Bride Afficheur LCD" version="A"/>
  </document>
- <document chapeau="0" desription="" file="D14T10036-7-1-D-Circuit Imprime.zip" ref="D14T10036-7-1" titre="PCB" type="plan" version="D"/>
- <document chapeau="0" desription="" file="D14T10036-7-2-D-Equipement.zip" ref="D14T10036-7-2" titre="Plan d’équipement" type="plan" version="D"/>
- <document chapeau="0" desription="" file="D14T10036-7-4-A Phoenix - Programmation Processeur.pdf" ref="D14T10036-7-4" titre="Procédure de programmation" type="procedure" version="A"/>
- <document chapeau="0" desription="" file="D14t10036-7-2-D-TRT_Epargne_Tropicalisation_top.pdf" ref="D14T10036-7-2-TRT" titre="Epargne_Tropicalisation_top" type="plan" version="D"/>
+ <document chapeau="0" desription="" file="D14T10036-7-1-D-Circuit Imprime.zip" ref="D14T10036-7-1" name="PCB" type="plan" version="D"/>
+ <document chapeau="0" desription="" file="D14T10036-7-2-D-Equipement.zip" ref="D14T10036-7-2" name="Plan d’équipement" type="plan" version="D"/>
+ <document chapeau="0" desription="" file="D14T10036-7-4-A Phoenix - Programmation Processeur.pdf" ref="D14T10036-7-4" name="Procédure de programmation" type="procedure" version="A"/>
+ <document chapeau="0" desription="" file="D14t10036-7-2-D-TRT_Epargne_Tropicalisation_top.pdf" ref="D14T10036-7-2-TRT" name="Epargne_Tropicalisation_top" type="plan" version="D"/>
 </dfab>

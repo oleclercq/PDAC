@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab export="zip" export_file="D14T10038-7-4-F-DFAB-Carte-Interface-PI.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-4-PI/export" export_target="sous-ensemble" name="Carte Interface PI" ref="D14T10038-7-4" sousensble="oui">
- <document chapeau="1" desription="D14T10038-7-4-F-DFAB_Carte_Interface PI.pdf" file="" ref="D14T10038-7-4" titre="DFAB Carte Interface PI" type="dfab" version="F">
-  <call ref="D14T10038-7-2" suivi="oui" titre="Dossier d'assemblage PCB" version="C"/>
-  <call ref="D14T10038-7-12" suivi="oui" titre="Plan d'Equipement Pi" version="D"/>
-  <call ref="D14T10038-7-40" suivi="oui" titre="BOM Carte Interface PI" version="F"/>
-  <call ref="D14T10038-7-16" suivi="oui" titre="Plan Epargne Tropicalisation PI" version="C"/>
-  <call ref="D17T10015-9-1" suivi="non" titre="Banc de test, Manuel Opérateur." version="A"/>
+ <document chapeau="1" desription="D14T10038-7-4-F-DFAB_Carte_Interface PI.pdf" file="" ref="D14T10038-7-4" name="DFAB Carte Interface PI" type="dfab" version="F">
+  <call ref="D14T10038-7-2" suivi="oui" name="Dossier d'assemblage PCB" version="C"/>
+  <call ref="D14T10038-7-12" suivi="oui" name="Plan d'Equipement Pi" version="D"/>
+  <call ref="D14T10038-7-40" suivi="oui" name="BOM Carte Interface PI" version="F"/>
+  <call ref="D14T10038-7-16" suivi="oui" name="Plan Epargne Tropicalisation PI" version="C"/>
+  <call ref="D17T10015-9-1" suivi="non" name="Banc de test, Manuel Opérateur." version="A"/>
  </document>
- <document chapeau="0" desription="D14T10038-7-40-F-BOM Carte Interface PI.xlsx" file="D14T10038-7-40-F-BOM Carte Interface PI.xlsx" ref="D14T10038-7-40" titre="BOM carte Interface PI" type="bom" version="F">
-  <call ref="D14T10038-7-1" suivi="oui" titre="PCB Carte Interface" version="C"/>
+ <document chapeau="0" desription="D14T10038-7-40-F-BOM Carte Interface PI.xlsx" file="D14T10038-7-40-F-BOM Carte Interface PI.xlsx" ref="D14T10038-7-40" name="BOM carte Interface PI" type="bom" version="F">
+  <call ref="D14T10038-7-1" suivi="oui" name="PCB Carte Interface" version="C"/>
  </document>
- <document desription="D14T10038-7-12-C-PET-PI.PDF" file="" ref="D14T10038-7-12" titre="Plan Equiement Interface PI" type="plan" version="D"/>
- <document desription="D14T10038-7-16-C-Epargne de tropicalisation Pile.PDF" file="" ref="D14T10038-7-16" titre="Plan Epargne de tropicalisation PI" type="plan" version="C"/>
+ <document desription="D14T10038-7-12-C-PET-PI.PDF" file="" ref="D14T10038-7-12" name="Plan Equiement Interface PI" type="plan" version="D"/>
+ <document desription="D14T10038-7-16-C-Epargne de tropicalisation Pile.PDF" file="" ref="D14T10038-7-16" name="Plan Epargne de tropicalisation PI" type="plan" version="C"/>
 </dfab>

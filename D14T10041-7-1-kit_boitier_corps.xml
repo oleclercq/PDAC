@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="non" export_file="D14T10041-7-1-D1 Kit corps de boitier.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-1-Kit corps de boitier/export" export_target="sous-ensemble" name="Corps de boitier" ref="D14T10041-7-1" sousensble="oui" version="">
- <document chapeau="0" desription="D14T10041-7-1-D1 Kit corps de boitier.xlsx" file="" name="BOM-Kit corps de boitier" ref="D14T10041-7-1" titre="BOM-Kit corps de boitier" type="BOM" version="D1">
-  <call file="" name="Corps de boitier ABS" ref="D14T10042-3-1" suivi="oui" titre="Corps de boitier ABS" version="A"/>
-  <call ref="D14T10054-7-1" titre="Embase cerclable" version="D"/>
-  <call file="" name="Etiquette rouge/vert corps" ref="D14T10053-7-3" suivi="oui" titre="Etiquette rouge/vert corps" version="A"/>
+ <document chapeau="0" desription="D14T10041-7-1-D1 Kit corps de boitier.xlsx" file="" name="BOM-Kit corps de boitier" ref="D14T10041-7-1" name="BOM-Kit corps de boitier" type="BOM" version="D1">
+  <call file="" name="Corps de boitier ABS" ref="D14T10042-3-1" suivi="oui" name="Corps de boitier ABS" version="A"/>
+  <call ref="D14T10054-7-1" name="Embase cerclable" version="D"/>
+  <call file="" name="Etiquette rouge/vert corps" ref="D14T10053-7-3" suivi="oui" name="Etiquette rouge/vert corps" version="A"/>
  </document>
- <document chapeau="0" desription="D14T10041-7-6-E Procédure d'assemblage - Corps boitier.pdf" file="D14T10041-7-6-E Procédure d'assemblage - Corps boitier.pdf" name="Procédure d'assemblage - Corps boitier" ref="D14T10041-7-6" titre="Procédure d'assemblage - Corps boitier NON PV" type="procedure" version="E">
+ <document chapeau="0" desription="D14T10041-7-6-E Procédure d'assemblage - Corps boitier.pdf" file="D14T10041-7-6-E Procédure d'assemblage - Corps boitier.pdf" name="Procédure d'assemblage - Corps boitier" ref="D14T10041-7-6" name="Procédure d'assemblage - Corps boitier NON PV" type="procedure" version="E">
   <call document="Nom" file="" name="BOM-Kit Corps du Boitier" ref="D14T10041-7-1" suivi="oui" version="D1"/>
  </document>
 </dfab>

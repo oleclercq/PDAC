@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10081-7-H-DFAB-PDAC-PI.zip" export_src="D14T10081 - Phoenix-PI/D14T10081-7-Fabrication/export" export_target="sous-ensemble" name="PDAC_PI" ref="D14T10081-7" type="product" version="H">
+<dfab export="zip" export_file="D14T10081-7-H-DFAB-PDAC-PI.zip" export_src="D14T10081 - Phoenix-PI/D14T10081-7-Fabrication/export" export_target="" name="PDAC_PI" ref="D14T10081-7" type="product" version="H">
  <document chapeau="oui" desription="Dossier de FAB" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" name="DFAB-Phoenix-PI" ref="D14T10081-7" type="dfab" version="H">
   <call desription="" name="BOM Phoenix-PI" ref="D14T10081-7-1" version="H"/>
   <call desription="" file="A Supprimer" name="Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" suivi="oui" version="E"/>
@@ -20,5 +20,4 @@
   <call document="Nom" file="vérification si existe dans DFAB pdf" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="non" version="AA"/>
  </document>
  <document desription="" file="D14T10081-7-3-B-Phoenix-PI - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10081-7-3" type="procedure" version="B"/>
- <document desription="" file="D14T10081-7-3-B-Phoenix-PI - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10081-7-3" type="plan" version="B"/>
 </dfab>

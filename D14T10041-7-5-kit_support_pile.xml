@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10041-7-9-B1-DFAB-Kit-Support-Pile-Cable.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-9-Kit_Support piles/export" export_target="sous-ensemble" name="Kit - Suport Pile" ref="D14T10041-7-9" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10041-7-9-B Procédure d'assemblage - Support Pile.pdf" name="Procédure d'assemblage Support Pile" ref="D14T10041-7-9" titre="Procédure d'assemblage Support Pile" type="dfab" version="B1">
-  <call ref="D14T10041-7-5" titre="Nomenclature 1 support de pile" version="B1"/>
+<dfab name="Kit - Suport Pile" ref="D14T10041-7-5" sousensble="oui" >
+ <document chapeau="0" desription="" file="D14T10041-7-9-B Procédure d'assemblage - Support Pile.pdf" ref="D14T10041-7-9" name="Procédure d'assemblage Support Pile" type="dfab" version="B2">
+  <call ref="D14T10041-7-5" name="Nomenclature 1 support de pile" version="B1"/>
  </document>
- <document chapeau="0" desription="BOM" file="D14T10041-7-5-B Kit support pile cable.xlsx" ref="D14T10041-7-5" titre="Nomenclature 1 support de pile" type="bom" version="B1">
-  <call ref="D14T10047-3-1" titre="Support pile" version="A"/>
+ <document chapeau="0" desription="BOM" file="D14T10041-7-5-B Kit support pile cable.xlsx" ref="D14T10041-7-5" name="Nomenclature 1 support de pile" type="bom" version="B1">
+ <call ref="D14T10047-3-1" name="Support pile" version="A"/>
  </document>
 </dfab>
+
+

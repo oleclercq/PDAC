@@ -1,4 +1,4 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab etat="export" export="non" export_file="" export_src="" export_target="" name="Bride Afficheur LCD" ref="D14T10050" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10050-7-1-A bride ecran LCD.pdf" ref="D14T10050-7-1" titre="Bride écran LCD" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10050-7-1-A bride ecran LCD.pdf" ref="D14T10050-7-1" name="Bride écran LCD" type="plan" version="A"/>
 </dfab>

@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab export="zip" export_file="D14T00038-7-3-F-DFAF_Carte_Interface_PV.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T00038-7-3-PV/exports" export_target="sous-ensemble" name="Carte_Interface_PV" ref="D14T10038-7-3" sousensble="oui">
- <document chapeau="1" desription="D14T00038-7-3-F-DFAF_Carte_Interface_PV.pdf" file="" name="DFAB Carte Interface PV" ref="D14T10038-7-3" titre="DFAB Carte Interface PV" type="dfab" version="F">
-  <call ref="D14T10038-7-2" suivi="oui" titre="Dossier d'assemblage PCB" version="C"/>
-  <call ref="D14T10038-7-14" suivi="oui" titre="Plan d'Equipement" version="D"/>
-  <call ref="D14T10038-7-30" suivi="oui" titre="BOM Carte Interface PV" version="F"/>
-  <call ref="D14T10038-7-18" suivi="oui" titre="Plan Epargne – Tropicalisation PV" version="C"/>
-  <call ref="D17T10015-9-1" suivi="non" titre="Banc de test, Manuel Opérateur." version="A"/>
+ <document chapeau="1" desription="D14T00038-7-3-F-DFAF_Carte_Interface_PV.pdf" file="" name="DFAB Carte Interface PV" ref="D14T10038-7-3" name="DFAB Carte Interface PV" type="dfab" version="F">
+  <call ref="D14T10038-7-2" suivi="oui" name="Dossier d'assemblage PCB" version="C"/>
+  <call ref="D14T10038-7-14" suivi="oui" name="Plan d'Equipement" version="D"/>
+  <call ref="D14T10038-7-30" suivi="oui" name="BOM Carte Interface PV" version="F"/>
+  <call ref="D14T10038-7-18" suivi="oui" name="Plan Epargne – Tropicalisation PV" version="C"/>
+  <call ref="D17T10015-9-1" suivi="non" name="Banc de test, Manuel Opérateur." version="A"/>
  </document>
- <document chapeau="0" desription="D14T10038-7-30-F-BOM Carte Interface PV LTC3128.xlsx" file="D14T10038-7-30-F-BOM Carte Interface PV LTC3128.xlsx" ref="D14T10038-7-30" titre="BOM carte Interface PV" type="bom" version="F">
-  <call ref="D14T10038-7-1" suivi="oui" titre="PCB Carte Interface" version="C"/>
+ <document chapeau="0" desription="D14T10038-7-30-F-BOM Carte Interface PV LTC3128.xlsx" file="D14T10038-7-30-F-BOM Carte Interface PV LTC3128.xlsx" ref="D14T10038-7-30" name="BOM carte Interface PV" type="bom" version="F">
+  <call ref="D14T10038-7-1" suivi="oui" name="PCB Carte Interface" version="C"/>
  </document>
- <document chapeau="0" desription="D14T10038-7-14-C-PET-PV LTC3128.PDF" file="D14T10038-7-14-C-PET-PV LTC3128.PDF" ref="D14T10038-7-14" titre="Plan Equipement PV" type="plan" version="D"/>
- <document chapeau="0" desription="D14T10038-7-18-C-Epargne de tropicalisation PV.PDF" file="D14T10038-7-18-C-Epargne de tropicalisation PV.PDF" ref="D14T10038-7-18" titre="Plan Epargne Tropicalisation PV" type="plan" version="C"/>
+ <document chapeau="0" desription="D14T10038-7-14-C-PET-PV LTC3128.PDF" file="D14T10038-7-14-C-PET-PV LTC3128.PDF" ref="D14T10038-7-14" name="Plan Equipement PV" type="plan" version="D"/>
+ <document chapeau="0" desription="D14T10038-7-18-C-Epargne de tropicalisation PV.PDF" file="D14T10038-7-18-C-Epargne de tropicalisation PV.PDF" ref="D14T10038-7-18" name="Plan Epargne Tropicalisation PV" type="plan" version="C"/>
 </dfab>

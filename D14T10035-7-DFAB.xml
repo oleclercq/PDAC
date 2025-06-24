@@ -14,8 +14,8 @@
  <file name="D14T10040_Capteur_champ_B.xml"/>
  <file name="D14T10040_Capteur_champ_B-PV.xml"/>
  <file name="D14T10041-7-1-kit_boitier_corps.xml"/>
- <file name="D14T10041-7-3-kit_chassis_interieur_non_PV.xml"/>
  <file name="D14T10041-7-2-kit_couvercle.xml"/>
+ <file name="D14T10041-7-3-kit_chassis_interieur_non_PV.xml"/>
  <file name="D14T10041-7-4-kit_chassis_interieur_PV.xml"/>
  <file name="D14T10041-7-5-kit_support_pile.xml"/>
  <file name="D14T10041-7-10-kit_cable_plat.xml"/>
@@ -25,6 +25,7 @@
  <file name="D14T10046-3-1-support electronique.xml"/>
  <file name="D14T10047-Support-Pile.xml"/>
  <file name="D14T10050_bride_lcd.xml"/>
+ <file name="D14T10052_Panneaux_solaire.xml"/>
  <file name="D14T10053_kit_etiquette_boitier.xml"/>
  <file name="D14T10054_Embase_Cerclable.xml"/>
  <file name="D15T10151_vis_imperdable.xml"/>

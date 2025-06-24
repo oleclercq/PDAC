@@ -14,7 +14,7 @@
   <call ref="D14T100_" suivi="oui" titre="Kit carte Interface PI" version="Z"/>
   <call ref="D14T100_" suivi="oui" titre="Kit corps de boitier" version="Z"/>
   <call file="A vérifier" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" titre="Kit couvercle boitier" version="C1"/>
-  <call ref="D14T10041-7-3" suivi="oui" titre="Kit chassis intérieur NON PV" version="Z"/>
+  <call file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" titre="Kit chassis intérieur NON PV" version="Z"/>
   <call file="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" titre="Câble carte Interface &lt;=> UC Phoenix" version="AA"/>
   <call ref="D14T10035-9-5" suivi="oui" titre="Phoenix Manuel d'installation Rapide" version="G7"/>
  </document>

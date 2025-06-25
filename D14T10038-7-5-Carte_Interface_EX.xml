@@ -1,16 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab export="zip" export_file="D14T10038-7-5-F-DFAB_Carte_interface_EX.zip" export_src="D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-5-EX/export" export_target="sous-ensemble" name="Carte_Interface_EX" ref="D14T10038-7-5" sousensble="oui">
- <document chapeau="0" desription="D14T10038-7-5-F-DFAB_Carte_Interface EX.pdf" file="" ref="D14T10038-7-5" name="DFAB_Carte_Interface EX" type="dfab" version="F">
-  <call ref="D14T10038-7-1" name="Dossier d'assemblage PCB." version="C"/>
-  <call ref="D14T10038-7-13" name="Plan d’équipement EX" version="D"/>
-  <call ref="D14T10038-7-50" name="BOM Carte Interface EX" version="F"/>
-  <call ref="D14T10038-7-17" name="Plan Epargne – Tropicalisation" version="C"/>
-  <call ref="D17T10015-9-1" suivi="non" name="Banc de test, Manuel Opérateur." version="A"/>
+ <document chapeau="0" desription="D14T10038-7-5-F-DFAB_Carte_Interface EX.pdf" file="" name="DFAB_Carte_Interface EX" ref="D14T10038-7-5" type="dfab" version="F">
+  <call file="" name="Dossier d'assemblage PCB." ref="D14T10038-7-2" suivi="oui" version="C"/>
+  <call name="Plan d’équipement EX" ref="D14T10038-7-13" version="D"/>
+  <call name="BOM Carte Interface EX" ref="D14T10038-7-50" version="F"/>
+  <call name="Plan Epargne – Tropicalisation" ref="D14T10038-7-17" version="C"/>
+  <call name="Banc de test, Manuel Opérateur." ref="D17T10015-9-1" suivi="non" version="A"/>
  </document>
- <document chapeau="0" desription="D14T10038-7-50-F-BOM carte Interface EX.xlsx" file="" ref="D14T10038-7-50" name="BOM carte Interface EX" type="bom" version="F">
-  <call ref="D14T10038-7-1" suivi="oui" name="PCB Carte Interface" version="C"/>
-  <call ref="D24T10002-7" suivi="oui" name="Carte Filtrage" version="B"/>
+ <document chapeau="0" desription="D14T10038-7-50-F-BOM carte Interface EX.xlsx" file="" name="BOM carte Interface EX" ref="D14T10038-7-50" type="bom" version="F">
+  <call name="PCB Carte Interface" ref="D14T10038-7-1" suivi="oui" version="C"/>
+  <call file="" name="Carte Filtrage" ref="D24T00002-7" suivi="oui" version="B"/>
  </document>
- <document chapeau="0" desription="D14T10038-7-13-C-PET-EX.PDF" file="" ref="D14T10038-7-13" name="Plan d’équipement EX" type="plan" version="D"/>
- <document chapeau="0" desription="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" file="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" ref="D14T10038-7-17" name="Epargne de tropicalisation EX" type="plan" version="C"/>
+ <document chapeau="0" desription="D14T10038-7-13-C-PET-EX.PDF" file="" name="Plan d’équipement EX" ref="D14T10038-7-13" type="plan" version="D"/>
+ <document chapeau="0" desription="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" file="D14T10038-7-17-C-Epargne de tropicalisation EX.PDF" name="Epargne de tropicalisation EX" ref="D14T10038-7-17" type="plan" version="C"/>
 </dfab>

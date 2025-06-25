@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" name="Carte Radio" ref="D14T10053" sousensble="oui">
+<dfab export="zip" export_file="D18T10004-7-C-DFAB-Carte-Modem.zip" export_src="D18T10003 - Carte radio iot/_D18T10003/D18T10004 - Hardware/D18T10004-7-Fabrication/export" export_target="sous-ensemble" name="Carte Radio" ref="D14T10053" sousensble="oui">
  <document chapeau="0" desription="" file="D14T10052" name="DFAB-Carte Modem" ref="D18T00004-7" type="dfab" version="C">
   <call file="" name="Plan d’équipement" ref="D18T10004-7-1" suivi="oui" version="B"/>
   <call file="" name="DFAB - PCB" ref="D18T10004-7-2" suivi="oui" version="B"/>

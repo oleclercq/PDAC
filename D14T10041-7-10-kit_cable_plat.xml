@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" infobulle="Manque dossier de FAB" name="Cable plat" ref="D14T10041-7-10" sousensble="oui" >
- <document document="DFab_Node" file="D14T10041-7-0-A-DFAB-Carte-Câble ES-UC.pdf" name="DFAB Câble Carte Interface - UC" ref="D14T10041-7-0" type="dfab" version="A" infobulle="Fichier à créer"/>
- <document chapeau="oui" desription="D14T10041-7-10-A Kit cable plat.xlsx" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" ref="D14T10041-7-10" name="Câble carte Interface &lt;=> UC Phoenix" type="BOM" version="A"/>
+<dfab export="non" export_file="" export_src="" export_target="" infobulle="Manque dossier de FAB" name="Cable plat" ref="D14T10041-7-10" sousensble="oui">
+ <document document="DFab_Node" file="" infobulle="Fichier à créer" name="DFAB Câble Carte Interface - UC" ref="" type="dfab" version=""/>
+ <document chapeau="oui" desription="D14T10041-7-10-A Kit cable plat.xlsx" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" type="BOM" version="A"/>
 </dfab>

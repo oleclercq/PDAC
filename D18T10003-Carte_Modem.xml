@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab export="non" export_file="" export_src="" export_target="" name="Carte Radio" ref="D14T10053" sousensble="oui">
+ <document chapeau="0" desription="" file="D14T10052" name="DFAB-Carte Modem" ref="D18T00004-7" type="dfab" version="C">
+  <call file="" name="Plan d’équipement" ref="D18T10004-7-1" suivi="oui" version="B"/>
+  <call file="" name="DFAB - PCB" ref="D18T10004-7-2" suivi="oui" version="B"/>
+  <call file="" name="BOM Modem" ref="D18T10004-7-4" suivi="oui" version="C"/>
+ </document>
+ <document chapeau="0" desription="" file="D18T10004-7-4-C-BOM-Carte radio.xlsx" name="BOM-Carte radio" ref="D18T10004-7-4" type="bom" version="C"/>
+ <document chapeau="0" desription="D14T10053-7-1 F0 masque face avant.pdf" file="D14T10053-7-1 F0 masque face avant.pdf" name="PCB" ref="D18T10004-7-1" type="plan" version="B"/>
+ <document chapeau="oui" desription="D14T10053-7-6 F0 Sérigraphie face avant.pdf" file="D14T10053-7-6 F0 Sérigraphie face avant.pdf" name="Paln Equipement" ref="D18T10004-7-2" type="plan" version="B"/>
+</dfab>

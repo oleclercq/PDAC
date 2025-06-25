@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" name="Kit Couvercle" ref="D14T10041-7-2" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10041-7-4-kit_chassis_interieur_PV.xml" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-2" type="bom" version="C1">
+<dfab export="zip" export_file="D14T10041-7-2-C1 Kit couvercle boitier.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-2-Kit couvercle boitier/export" export_target="sous-ensemble" name="Kit Couvercle" ref="D14T10041-7-2" sousensble="oui">
+ <document chapeau="0" date="09/12/2020" desription="" file="D14T10041-7-2-C1 Kit couvercle boitier.xlsx" name="BOM  Kit Couvercle Boitier" ref="D14T10041-7-2" type="bom" version="C1">
   <call file="" name="Couvercle boitier PCK" ref="D14T10043-3-1" suivi="oui" version="C"/>
   <call file="" name="Vis à gorge INOX" ref="D15T10151-7" suivi="oui" version="A"/>
   <call desription="" file="" name="Vignette haute logo couvercle" ref="D14T10053-7-2" suivi="oui" version="A"/>

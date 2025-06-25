@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab name="Couvercle boitier" ref="D14T10043" sousensble="oui">
- <document chapeau="0" file="D14T10043-3-1-C Couvercle boitier PDAC.PDF" ref="D14T10043-3-1" name="Couvercle boitier PDAC" type="plan" version="C"/>
+<dfab export="zip" export_file="D14T10043-7-2-A-capot boitier PDAC-2015-06-09.zip" export_src="D14T10043 - Couvercle de boitier/export" export_target="sous-ensemble" name="Couvercle boitier" ref="D14T10043" sousensble="oui">
+ <document chapeau="0" file="capot boitier PDAC - 2015-06-09.pdf" name="capot boitier PDAC - 2015-06-09.pdf" ref="" type="plan" version=""/>
+ <document chapeau="0" file="D14T10043-3-2-A -capot boitier PDAC-2015-06-09.step" name="Capot boitier PDAC-2015-06-09.step" ref="D14T10043-3-2" type="plan" version="C"/>
+ <document chapeau="0" file="D14T10043-3-2-A-capot boitier PDAC-2015-06-09.igs" name="Capot boitier PDAC-2015-06-09.igs" ref="D14T10043-3-2" type="plan" version="C"/>
+ <document chapeau="0" file="D14T10043-7-1 - A0 couvercle boitier.dwg" name="D14T10043-7-1 - A0 couvercle boitier.dwg" ref="D14T10043-7-1" type="plan" version="A0"/>
+ <document chapeau="0" file="D14T10043-7-1 - A0 couvercle boitier.pdf" name="D14T10043-7-1 - A0 couvercle boitier.pdf" ref="D14T10043-7-1" type="plan" version="A0"/>
+ <document chapeau="0" file="D14T10043-7-1 B capot - evo2.pdf" name="Capot - evo2.pdf" ref="D14T10043-7-1" type="plan" version="B"/>
+ <document chapeau="0" file="D14T10043-7-2 - A0 couvercle boitier Detail finition capot.dwg" name="Couvercle boitier Detail finition capot.dwg" ref="D14T10043-7-2" type="plan" version="A0"/>
+ <document chapeau="0" file="D14T10043-7-2 - A0 couvercle boitier Detail finition capot.pdf" name="Couvercle boitier Detail finition capot.pdf" ref="D14T10043-7-2" type="plan" version="A0"/>
 </dfab>

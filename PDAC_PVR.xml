@@ -1,20 +1,22 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" name="PDAC_PV-R" ref="D14T10085-7" type="product" version="C">
- <document chapeau="oui" desription="D14T10085-7-2-B3 Phoenix-PV-R - Procédure d'assemblage.pdf" file="D14T10085-7-2-B3 Phoenix-PV-R - Procédure d'assemblage.pdf" ref="D14T10085-7-2" name="DFAB-Phoenix-PV-R" type="dfab" version="B3">
-  <call desription="" ref="D14T10083-7-1" suivi="oui" name="BOM Phoenix-EX" version="H"/>
-  <call desription="" ref="D14T10041-7-6" name="Phoenix - Procédure d'assemblage – Corps Boitier" version="E"/>
-  <call desription="" ref="D14T10041-7-7" suivi="oui" name="Phoenix - Procédure d'assemblage - Châssis Intérieur" version="D"/>
-  <call desription="" ref="D17T10016-9-1" suivi="non" name="Plan Equipement" version="D"/>
-  <call desription="" ref="D14T10083-7-3" suivi="oui" name="Actions_contrôles_Post_Test_EMS" version="B"/>
+<dfab export="zip" export_file="D14T10085-7-B2-DFAB-PDAC-PV-R.zip" export_src="D14T10085 - Phoenix-PV-R/D14T10085-7 - Fabrication/export" export_target="" name="PDAC_PV-R" ref="D14T10085-7" type="product" version="C">
+ <document chapeau="oui" date="08/01/2025" desription="D14T10085-7-2-B3 Phoenix-PV-R - Procédure d'assemblage.pdf" file="D14T10085-7-2-B3 Phoenix-PV-R - Procédure d'assemblage.pdf" name="DFAB-Phoenix-PV-R" ref="D14T10085-7-2" type="dfab" version="B3">
+  <call desription="" file="" name="BOM Phoenix-EX" ref="D14T10085-7-1" suivi="oui" version="B2"/>
+  <call desription="" name="Phoenix - Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>
+  <call desription="" file="" name="Phoenix - Procédure d'assemblage - Châssis Intérieur" ref="D14T10041-7-8" suivi="oui" version="B"/>
+  <call desription="" file="" name="D14T10038-7-3-E-Kit carte Interface PV LTC31281" ref="D14T10038-7-4" suivi="oui" version="F"/>
+  <call desription="" file="" name="Banc de test - Manuel d'installation et d'utilisation" ref="D17T10016-9-1" suivi="non" version="B"/>
+  <call desription="" file="" name="Manuel d’Installation Rapide" ref="D14T10035-9-5" suivi="oui" version="G"/>
+  <call desription="" file="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10081-7-3" suivi="oui" version="A"/>
  </document>
- <document chapeau="0" desription="D14T10085-7-1-B2 Phoenix-PV-R.xlsx" file="D14T10085-7-1-B2 Phoenix-PV-R.xlsx" ref="D14T10085-7-1" name="BOM Phoenix-PV-R" type="bom" version="B2">
-  <call ref="D14T10038-7-5" suivi="oui" name="Kit carte Interface EX" version="F"/>
-  <call ref="D14T10041-7-1" suivi="oui" name="Kit corps de boitier" version="D1"/>
-  <call ref="D14T10041-7-2" suivi="oui" name="Kit couvercle boitier" version="C1"/>
-  <call file="" name="Kit chassis intérieur PV" ref="D14T10041-7-4" suivi="oui" name="Kit chassis intérieur NON PV" version="C"/>
-  <call ref="D14T10041-7-10" suivi="oui" name="Câble carte Interface &lt;=> UC Phoenix" version="A"/>
-  <call ref="D14T10035-9-5" suivi="oui" name="Phoenix Manuel d'installation Rapide" version="G7"/>
+ <document chapeau="0" date="18/10/2022" desription="D14T10085-7-1-B2 Phoenix-PV-R.xlsx" file="D14T10085-7-1-B2 Phoenix-PV-R.xlsx" name="BOM Phoenix-PV-R" ref="D14T10085-7-1" type="bom" version="B2">
+  <call file="" name="Kit carte Interface EX" ref="D14T10038-7-3" suivi="oui" version="E"/>
+  <call file="" name="Kit corps de boitier" ref="D14T10041-7-1" suivi="oui" version="D"/>
+  <call file="" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" version="C"/>
+  <call file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-4" suivi="oui" version="B"/>
+  <call name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" version="A"/>
+  <call name="Phoenix Manuel d'installation Rapide" ref="D14T10035-9-5" suivi="oui" version="G7"/>
  </document>
- <document chapeau="0" desription="D14T10085-7-3-A-Phoenix-PV_R-Procédure_post_EMS.pdf" file="D14T10085-7-3-A-Phoenix-PV_R-Procédure_post_EMS.pdf" ref="D14T10085-7-3" name="Procédure_post_EMS" type="procedure" version="A"/>
+ <document chapeau="0" date="20/01/2025" desription="D14T10085-7-3-A-Phoenix-PV_R-Procédure_post_EMS.pdf" file="D14T10085-7-3-A-Phoenix-PV_R-Procédure_post_EMS.pdf" name="Procédure_post_EMS" ref="D14T10085-7-3" type="procedure" version="A"/>
 </dfab>

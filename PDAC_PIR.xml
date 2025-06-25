@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="" export_src="" export_target="" name="PDAC_PI-R" ref="D14T10084-7" type="product" version="C">
+<dfab export="zip" export_file="D14T10084-7-B3-DFAB-PDAC-PI-R.zip" export_src="D14T10084 - Phoenix-PI-R/D14T10084-7 - Fabrication/export" export_target="" name="PDAC_PI-R" ref="D14T10084-7" type="product" version="C">
  <document chapeau="oui" desription="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" file="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" name="DFAB-Phoenix-PI-R" ref="D14T10084-7-2" type="dfab" version="B3">
   <call desription="" name="BOM Phoenix-PI-R" ref="D14T10084-7-1" suivi="oui" version="B2"/>
   <call desription="" name="Phoenix - Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="non" export_file="" export_src="" export_target="" name="Kit Couvercle" ref="D14T10041-7-2" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10041-7-4-kit_chassis_interieur_PV.xml" name="Kit Couvercle" ref="D14T10041-7-2" name="BOM Châssis intérieur NON PV" type="bom" version="C1">
-  <call file="" name="Couvercle boitier PCK" ref="D14T10043-3-1" suivi="oui" name="Kit carte UC/AFF, LED" version="C"/>
-  <call file="" name="Vis à gorge INOX" ref="D15T10151-7" suivi="oui" name="Kit capteur champ E" version="A"/>
-  <call desription="" file="" name="Vignette haute logo couvercle" ref="D14T10053-7-2" suivi="oui" name="Chassis intérieur ABS-PC" version="A"/>
+ <document chapeau="0" desription="" file="D14T10041-7-4-kit_chassis_interieur_PV.xml" ref="D14T10041-7-2" name="BOM Châssis intérieur NON PV" type="bom" version="C1">
+  <call file="" name="Couvercle boitier PCK" ref="D14T10043-3-1" suivi="oui" version="C"/>
+  <call file="" name="Vis à gorge INOX" ref="D15T10151-7" suivi="oui" version="A"/>
+  <call desription="" file="" name="Vignette haute logo couvercle" ref="D14T10053-7-2" suivi="oui" version="A"/>
  </document>
 </dfab>

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="non" export_file="" export_src="" export_target="" infobulle="Dossier à copleter" name="Etiquettes boitier" ref="D14T10053" sousensble="oui">
- <document chapeau="0" desription="D14T10053-7-1 F0 masque face avant.pdf" file="D14T10053-7-1 F0 masque face avant.pdf" name="Face Avant Masque" ref="D14T10053-7-1" name="Face Avant Masque" type="" version="F0"/>
- <document chapeau="oui" desription="D14T10053-7-6 F0 Sérigraphie face avant.pdf" file="D14T10053-7-6 F0 Sérigraphie face avant.pdf"  infobulle="Manque fichier source" name="Face Avant Sérigraphie" ref="D14T10053-7-6" name="Face Avant Sérigraphie" type="zz" version="F0"/>
- <document chapeau="0" desription="A vignette haute - logo couvercle.pdf" file="" infobulle="Fichier incomplet" name="Vignette Haute - Logo Couvercle" ref="D14T10053-7-2" name="Vignette Haute - Logo Couvercle" type="" version="A_"/>
+ <document chapeau="0" desription="D14T10053-7-1 F0 masque face avant.pdf" file="D14T10053-7-1 F0 masque face avant.pdf" name="Face Avant Masque" ref="D14T10053-7-1" type="" version="F0"/>
+ <document chapeau="oui" desription="D14T10053-7-6 F0 Sérigraphie face avant.pdf" file="D14T10053-7-6 F0 Sérigraphie face avant.pdf"  infobulle="Manque fichier source" name="Face Avant Sérigraphie" ref="D14T10053-7-6" type="zz" version="F0"/>
+ <document chapeau="0" desription="A vignette haute - logo couvercle.pdf" file="" infobulle="Fichier incomplet" name="Vignette Haute - Logo Couvercle" ref="D14T10053-7-2" type="" version="A_"/>
  <document chapeau="oui" file="D14T10053-7-3-A0-etiquette_laterale_demi_format.pdf" ref="D14T10053-7-3" name="Etiquette_laterale_demi_format.pdf" type="zz" version="A0" infobulle="Manque fichier source"/>
 </dfab>

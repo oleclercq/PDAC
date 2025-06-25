@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="zip" export_file="D14T10042-7-1-A0-corps boitier.zip" export_src="D14T10042 - Corps de boitier/export" export_target="sous-ensemble" name="Corps de boitier" ref="D14T10042" sousensble="oui" version="">
- <document chapeau="oui" desription="D14T10042-3-1-A Corps boitier PDAC.PDF" file="z" name="Corps boitier PDAC" ref="D14T10042-7-1" name="Corps boitier PDAC" type="plan" version="A0"/>
+ <document chapeau="oui" desription="D14T10042-3-1-A Corps boitier PDAC.PDF" file="z" ref="D14T10042-7-1" name="Corps boitier PDAC" type="plan" version="A0"/>
 </dfab>

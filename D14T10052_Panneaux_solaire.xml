@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <dfab etat="export" export="zip" export_file="D14T10052-7-1-B-DFAB-Panneaux-solaires.zip" export_src="D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication/export" export_target="sous-ensemble" name="Panneaux photovoltaiques" ref="D14T10052" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10052" name="Procédure d'assemblage - Panneaux solaires.pdf" ref="D14T10052-7-1" name="D14T10052" type="dfab" version="B">
-  <call file="" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" name="E" version="B"/>
-  <call file="" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3" suivi="oui" name="E" version="B"/>
+ <document chapeau="0" desription="" file="D14T10052" name="Procédure d'assemblage - Panneaux solaires.pdf" ref="D14T10052-7-1" type="dfab" version="B">
+  <call file="" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="B"/>
+  <call file="" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3" suivi="oui" version="B"/>
  </document>
- <document chapeau="0" desription="" file="D14T10052-7-2-B Kit 1 panneau solaire gauche.xlsx" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2" name="D14T10052" type="bom" version="B"/>
- <document chapeau="0" desription="" file="D14T10052-7-3-B Kit 1 panneau solaire droit.xlsx" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3" name="D14T10052" type="bom" version="B"/>
+ <document chapeau="0" desription="" file="D14T10052-7-2-B Kit 1 panneau solaire gauche.xlsx" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2"  type="bom" version="B"/>
+ <document chapeau="0" desription="" file="D14T10052-7-3-B Kit 1 panneau solaire droit.xlsx" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3"  type="bom" version="B"/>
 </dfab>

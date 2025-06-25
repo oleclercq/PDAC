@@ -4,11 +4,11 @@
  <document box="oui" chapeau="0" desription="D14T10041-7-4-C Kit chassis interieur PV.xlsx" file="D14T10041-7-4-C Kit chassis interieur PV.xlsx" ref="D14T10041-7-4" name="BOM Kit chassis interieur PV" type="dfab" version="C">
   <call desription="" ref="D14T10036-7-3" suivi="oui" name="Kit carte UC/AFF, LED (1-Série1)" version="E"/>
   <call desription="" ref="D14T10039-7-3" suivi="oui" name="Kit capteur champ E" version="C"/>
-  <call desription="" file="" name="Panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" name="Panneau solaire gauche" version="A"/>
-  <call desription="" file="" name="Panneau solaire Droit" ref="D14T10052-7-3" suivi="oui" name="Panneau solaire Droit" version="A"/>
+  <call desription="" file="" name="Panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="A"/>
+  <call desription="" file="" name="Panneau solaire Droit" ref="D14T10052-7-3" suivi="oui" version="A"/>
   <call desription="" ref="D14T10046-3-1" name="Chassis intérieur ABS-PC" version="B"/>
   <call desription="" ref="D14T10040-7-2" suivi="oui" name="Cpt de Champ B" version="B"/>
-  <call file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" name="Masque av PVC sérig carte UC/AFF" version="F"/>
-  <call desription="" file="" name="Sérigraphie face avant" ref="D14T10053-7-6" suivi="oui" name="Masque av PVC sérig carte UC/AFF" version="F0"/>
+  <call file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" version="F"/>
+  <call desription="" file="" name="Sérigraphie face avant" ref="D14T10053-7-6" suivi="oui" version="F0"/>
  </document>
 </dfab>

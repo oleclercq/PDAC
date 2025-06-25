@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab etat="export" export="zip" export_file="D14T10040-7-2-B-Bobine-Champ-B-PV.zip" export_src="D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-enemble" name="Capteur de Champs B-PV" ref="D14T10040" sousensble="oui">
+<dfab etat="export" export="zip" export_file="D14T10040-7-2-B-Bobine-Champ-B-PV.zip" export_src="D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-ensemble" name="Capteur de Champs B-PV" ref="D14T10040" sousensble="oui">
  <document chapeau="0" description="" file="D14T10040-7-2-B-Bobine champ B.pdf" name="Capteur de champ B PV" ref="D14T10040-7-2" type="dfab" version="B">
   <call name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" suivi="oui" version="B"/>
  </document>

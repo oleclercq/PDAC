@@ -1,4 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<dfab name="Module support electronique PDAC" ref="D14T10046-3-1" sousensble="oui">
- <document chapeau="0" file="D14T10046-3-1-B Module support electronique PDAC.PDF" ref="D14T10046-3-1" name="Module support electronique PDAC" type="plan" version="B"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<dfab export="zip" export_file="D14T10046-3-1-B-Module-support-electronique PDAC.zip" export_src="D14T10046 - Chassis interieur boitier/export" export_target="sous-ensemble" name="Chassis Support Carte electronique" ref="D14T10046-3-1" sousensble="oui">
+ <document chapeau="0" file="D14T10046-3-1-B-Module-support-electronique PDAC.PDF" name="Module-support-electronique PDAC.PDF" ref="D14T10046-3-1" type="plan" version="B"/>
+ <document chapeau="0" file="D14T10046-3-1-B-Module-support-electronique PDAC-3D.PDF" name="Module-support-electronique PDAC-3D.PDF" ref="D14T10046-3-1" type="plan" version="B"/>
+ <document chapeau="0" file="D14T10046-3-1-B Module support electronique PDAC.step" name="Module support electronique PDAC.step" ref="D14T10046-3-1" type="plan" version="B"/>
 </dfab>

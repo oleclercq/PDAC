@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
 <dfab export="zip" export_file="D14T10041-7-5-B1-DFAB-Kit-Support-Pile-Cable.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-5-Kit_Support piles/export" export_target="sous-ensemble" name="Kit - Suport Pile" ref="D14T10041-7-5" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10041-7-9-B Procédure d'assemblage - Support Pile.pdf" name="Procédure d'assemblage Support Pile" ref="D14T10041-7-9" type="dfab" version="B1">
+ <document chapeau="0" desription="" file="D14T10041-7-9-B Procédure d'assemblage - Support Pile.pdf" name="Procédure d'assemblage Support Pile" ref="D14T10041-7-9" type="dfab" version="B1" date="05/06/2025">
   <call name="Nomenclature 1 support de pile" ref="D14T10041-7-5" version="B1"/>
  </document>
- <document chapeau="0" desription="BOM" file="D14T10041-7-5-B Kit support pile cable.xlsx" name="Nomenclature 1 support de pile" ref="D14T10041-7-5" type="bom" version="B1">
+ <document chapeau="0" desription="BOM" file="D14T10041-7-5-B Kit support pile cable.xlsx" name="Nomenclature 1 support de pile" ref="D14T10041-7-5" type="bom" version="B1" date="23/07/2018">
   <call file="" name="Support pile" ref="D14T10047-7-1" suivi="oui" version="A0"/>
  </document>
 </dfab>

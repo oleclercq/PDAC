@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab name="1 Suport Pile" ref="D14T10047-7-1" sousensble="oui" etat="export">
- <document chapeau="0" desription="" file="D14T10047-3-1-A Support Pile - 3D.PDF" ref="D14T10047-3-1" name="Support Pile 3D.PDF" type="plan" version="A"/>
- <document chapeau="0" desription="" file="D14T10047-3-1-A Support Pile.PDF" ref="D14T10047-3-1" name="Support Pile.PDF" type="plan" version="A"/>
- <document chapeau="0" desription="" file="D14T10047-3-1-A Support Pile.step" ref="D14T10047-3-1" name="Support Pile.step" type="plan" version="A"/>
- <document chapeau="0" desription="" file="D14T10047-7-1-A0 Support pile.pdf" ref="D14T10047-7-1" name="Support Pile.PDF" type="plan" version="A"/>
+<dfab etat="export" export="zip" export_file="D14T10047-3-1-A-DFAB-Support Pile.zip" export_src="D14T10047 - Support de pile/export" export_target="sous-ensemble" name="1 Suport Pile" ref="D14T10047" sousensble="oui">
+ <document chapeau="0" desription="" file="D14T10047-3-1-A Support Pile - 3D.PDF" name="Support Pile 3D.PDF" ref="D14T10047-3-1" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10047-7-1-A0 Support pile.pdf" name="Support Pile.PDF" ref="D14T10047-3-1" type="plan" version="A0"/>
+ <document chapeau="0" desription="" file="D14T10047-3-1-A Support Pile.step" name="Support Pile.step" ref="D14T10047-3-1" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10047-7-1-A0 Support pile.pdf" name="Support Pile.PDF" ref="D14T10047-7-1" type="plan" version="A"/>
 </dfab>

@@ -1,5 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab name="Embase cerclable" ref="D14T10054" sousensble="oui" etat="export">
- <document chapeau="oui" desription="" file="" ref="D14T10054-7-1" name="Embase cerclable" type="plan" version="D"/>
+<dfab etat="export" export="zip" export_file="D14T10054-7-1-D embase cerclable.zip" export_src="D14T10054 - Embase cerclable/D14T10054-7-Fabrication/export" export_target="sous-ensemble" name="Embase Cerclable" ref="D14T10054" sousensble="oui">
+ <document chapeau="oui" desription="" file="D14T10054-7-1-D-Embase cerclable.pdf" name="Embase cerclable.pdf" ref="D14T10054-7-1" type="plan" version="D"/>
+ <document chapeau="oui" desription="" file="D14T10054-7-1-D embase cerclable.SLDASM" name="Embase cerclable.SLDASM" ref="D14T10054-7-1" type="plan" version="D"/>
+ <document chapeau="oui" desription="" file="D14T10054-7-1-D embase cerclable.SLDDRW" name="Embase cerclable.SLDDRW" ref="D14T10054-7-1" type="plan" version="D"/>
+ <document chapeau="oui" desription="" file="D14T10054-7-1-D embase cerclable.SLDPRT" name="Embase cerclable.SLDPRT" ref="D14T10054-7-1" type="plan" version="D"/>
+ <document chapeau="oui" desription="" file="D14T10054-7-1-D embase cerclable.STEP" name="Embase cerclable.STEP" ref="D14T10054-7-1" type="plan" version="D"/>
+ <document chapeau="oui" desription="" file="D14T10054-7-2 A0 bride mise à la masse.dxf" name="Bride mise à la masse.dxf" ref="D14T10054-7-2" type="plan" version="D"/>
 </dfab>

@@ -1,4 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab etat="export" export="non" export_file="" export_src="" export_target="" name="Bride Afficheur LCD" ref="D14T10050" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10050-7-1-A bride ecran LCD.pdf" ref="D14T10050-7-1" name="Bride écran LCD" type="plan" version="A"/>
+<dfab etat="export" export="zip" export_file="D14T10050-7-1-A-Bride-Aafficheur-PDAC.zip" export_src="D14T10050 - Bride LCD/export" export_target="sous-ensemble" name="Bride Afficheur LCD" ref="D14T10050" sousensble="oui">
+ <document chapeau="0" desription="" file="D14T10050-7-1-A bride ecran LCD.pdf" name="Bride ecran LCD.pdf" ref="D14T10050-7-1" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10050-3-1-A Bride afficheur PDAC - 3D.PDF" name="Bride afficheur PDAC - 3D.PDF" ref="D14T10050-3-1" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10050-3-1-A Bride afficheur PDAC.igs" name="Bride afficheur PDAC.igs" ref="D14T10050-3-1" type="plan" version="A"/>
+ <document chapeau="0" desription="" file="D14T10050-3-1-A Bride afficheur PDAC.step" name="Bride afficheur PDAC.step" ref="D14T10050-3-1" type="plan" version="A"/>
 </dfab>

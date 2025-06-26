@@ -2,7 +2,7 @@
 <!DOCTYPE myXmlBOM>
 <dfab export="zip" export_file="D14T10042-7-1-A-Corps_Boitier.zip" export_src="D14T10042 - Corps de boitier/export" export_target="sous-ensemble" name="Corps de boitier" ref="D14T10042" sousensble="oui" version="">
  <document chapeau="oui" desription="D14T10042-3-1-A Corps boitier PDAC.PDF" file="D14T10042-7-1-A0 corps boitier.pdf" name="Corps boitier.pdf " ref="D14T10042-7-1" type="plan" version="A0"/>
- <document file="D14T10042-3-1-A Corps boitier PDAC-3D.PDF" name="Corps boitier PDAC-3D.PDF" ref="D14T10042-3-" type="plan" version="A"/>
+ <document file="D14T10042-3-1-A Corps boitier PDAC-3D.PDF" name="Corps boitier PDAC-3D.PDF" ref="D14T10042-3-1" type="plan" version="A"/>
  <document file="D14T10042-3-1-A Corps boitier PDAC.PDF" name="Corps boitier PDAC.PDF" ref="D14T10042-7-1" type="plan" version="A"/>
  <document file="D14T10042-3-1-A Corps boitier PDAC.step" name="D14T10042-3-1-A Corps boitier PDAC.step" ref="D14T10042-3-1" type="plan" version="B1"/>
  <document file="D14T10042-3-1-A Corps boitier PDAC.igs." name="D14T10042-3-1-A Corps boitier PDAC.igs" ref="D14T10042-3-1" type="plan" version="A"/>

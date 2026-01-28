@@ -1,0 +1,5 @@
+<dfab bat_file="" export="non" export_file="" export_src="" export_target="" name="Carte-UC_PCB-Commun" prepar_path="" ref="D14T10036-7-1" type="element" version="A">
+    <document file="" name="PCB-GERBER" path="" ref="D14T10036-7-1" type="plan" version="D"/>
+    <document file="" name="Plan d’équipement" path="" ref="D14T10036-7-2" type="plan" version="D"/>
+    <document file="" name="Epargne_Tropicalisation_top" path="" ref="D14T10036-7-2-TRT" type="plan" version="D"/>
+</dfab>

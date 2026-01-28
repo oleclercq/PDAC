@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE myXmlBOM>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-14-A Kit Chassis-interieur PV-Phoenix-A/remove_prepar_export.bat" check="0" date="" export="non" export_file="D14T10041-7-14-A Kit chassis interieur PV-phoenix-A.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-14-A Kit Chassis-interieur PV-Phoenix-A/export" export_target="sous-ensemble" name="Chassis interieur PV-Phoenix-A" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-14-A Kit Chassis-interieur PV-Phoenix-A/preparExport" ref="D14T10041-7-14" sousensble="oui" tooltip="" type="element" version="" workingdir="">
+    <document chapeau="0" date="20/03/2020" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-14-A1- Procédure d'assemblage - Chassis Interieur Phoenix-A-PV.pdf" name="Procédure d'assemblage - Chassis Interieur PV-Phoenix-A" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-14-A Kit Chassis-interieur PV-Phoenix-A" ref="D14T10041-7-14" type="dfab" version="A">
+        <call file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur PV-Phoenix-A" ref="D14T10041-7-13" suivi="oui" version="A"/>
+    </document>
+    <document box="oui" chapeau="0" date="27/04/2020" desription="D14T10041-7-4-C Kit chassis interieur PV.xlsx" file="D14T10041-7-13-A Kit chassis interieur PV-phoenix-A.xlsx" name="BOM Kit chassis interieur PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-14-A Kit Chassis-interieur PV-Phoenix-A" ref="D14T10041-7-13" type="bom" version="A">
+        <call desription="" name="Kit carte UC/AFF, LED (1-Série1)" ref="D23T10001-7-0" suivi="oui" version="A"/>
+        <call desription="" name="Kit capteur champ E" ref="D14T10039-7-4" suivi="oui" version="D"/>
+        <call desription="" file="" name="Panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="A"/>
+        <call desription="" file="" name="Panneau solaire Droit" ref="D14T10052-7-3" suivi="oui" version="A"/>
+        <call desription="" name="Chassis intérieur ABS-PC" ref="D14T10046-3-1" version="B"/>
+        <call desription="" name="Cpt de Champ B" ref="D14T10040-7-2" suivi="oui" version="B"/>
+        <call file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" version="F"/>
+    </document>
+</dfab>

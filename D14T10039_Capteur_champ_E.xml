@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab export="zip" export_file="D14T10039-7-4-D-FAB-Capteur-Champ-E.zip" export_src="D14T10039 - Capteur champ E/D14T10039-7 Fabrication/export" export_target="sous-ensemble" infobulle="nouvelle version en attente" name="Capteur de Champs E" ref="D14T10039" sousensble="oui" version="">
- <document chapeau="0" date="29/03/2023" desription="" file="D14T10039-7-E-FAB Capteur champ E.pdf" ref="D14T10039-7-4" name="D-FAB Capteur champ E" type="dfab" version="D">
-  <call file="" name="Circuit Imprimé capteur de champ E" ref="D14T10039-7-1" suivi="oui" version="C"/>
-  <call ref="D14T10039-7-2" suivi="oui" name="Plan d'Equipement capteur de champ E" version="C"/>
-  <call file="" name="BOM capteur de champ E" ref="D14T10039-7-3" suivi="oui" version="C"/>
- </document>
- <document chapeau="0" desription="D14T10039-7-3-D-Kit Bom Cpt champ E.xlsx" file="" name="BOM Capteur champ E" ref="D14T10039-7-3" type="bom" version="C">
-  <call ref="D14T10039-7-1" suivi="oui" name="PCB Capteur de champ E" version="C"/>
- </document>
- <document chapeau="0" desription="D14T10039-7-1-C-Circuit imprime.zip" file="" ref="D14T10039-7-1" name="PCB Capteur de champ E" type="plan" version="C"/>
- <document chapeau="0" desription="D14T10039-7-2-C-Equipement.zip" file="" ref="D14T10039-7-2" name="Plan Equipement" type="plan" version="C"/>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication/remove_tmp_export.bat" check="0" date="" export="oui" export_file="D14T10039-7-E-DFAB Capteur champ E.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication/export" export_target="sous-ensemble" infobulle="nouvelle version en attente" name="Capteur de Champs E" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication/tmpExport" ref="D14T10039" sousensble="oui" tooltip="" type="element" version="" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication">
+    <document chapeau="0" check="1" date="29/03/2023" desription="" file="D14T10039-7-E-DFAB Capteur champ E.pdf" name="D-FAB Capteur champ E" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication" ref="D14T10039-7-4" tooltip="" type="dfab" version="D">
+        <call file="" name="Circuit Imprimé capteur de champ E" ref="D14T10039-7-1" suivi="oui" version="C"/>
+        <call name="Plan d'Equipement capteur de champ E" ref="D14T10039-7-2" suivi="oui" version="C"/>
+        <call date="" file="" name="BOM capteur de champ E" ref="D14T10039-7-3" suivi="oui" tooltip="" version="D"/>
+    </document>
+    <document chapeau="0" check="1" date="04/06/2025" desription="D14T10039-7-3-D-Kit Bom Cpt champ E.xlsx" file="D14T10039-7-3-D-Bom capteur champ E.xlsx" name="BOM Capteur champ E" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication" ref="D14T10039-7-3" tooltip="" type="bom" version="D">
+        <call name="PCB Capteur de champ E" ref="D14T10039-7-1" suivi="oui" version="C"/>
+    </document>
+    <document chapeau="0" check="1" date="06/07/2019" desription="D14T10039-7-1-C-Circuit imprime.zip" file="D14T10039-7-1-C-Circuit imprime.zip" name="PCB Capteur de champ E" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication" ref="D14T10039-7-1" tooltip="" type="plan" version="C"/>
+    <document chapeau="0" check="1" date="23/11/2020" desription="D14T10039-7-2-C-Equipement.zip" file="D14T10039-7-2-C-Equipement.zip" name="Plan Equipement" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10039 - Capteur champ E/D14T10039-7 Fabrication" ref="D14T10039-7-2" tooltip="" type="plan" version="C"/>
 </dfab>

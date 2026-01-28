@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab etat="export" export="zip" export_file="D14T10052-7-1-B-DFAB-Panneaux-solaires.zip" export_src="D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication/export" export_target="sous-ensemble" name="Panneaux photovoltaiques" ref="D14T10052" sousensble="oui">
- <document chapeau="0" desription="" file="D14T10052" name="Procédure d'assemblage - Panneaux solaires.pdf" ref="D14T10052-7-1" type="dfab" version="B">
-  <call file="" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="B"/>
-  <call file="" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3" suivi="oui" version="B"/>
- </document>
- <document chapeau="0" desription="" file="D14T10052-7-2-B Kit 1 panneau solaire gauche.xlsx" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2"  type="bom" version="B"/>
- <document chapeau="0" desription="" file="D14T10052-7-3-B Kit 1 panneau solaire droit.xlsx" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3"  type="bom" version="B"/>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication/remove_prepar_export.bat" check="0" date="" etat="export" export="non" export_file="D14T10052-7-1-B-DFAB-Panneaux-solaires.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication/export" export_target="sous-ensemble" name="Panneaux Photovoltaiques" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication/preparExport" ref="D14T10052" sousensble="oui" tooltip="" type="element" version="" workingdir="">
+    <document chapeau="0" desription="" file="D14T10052-7-1-B Procédure d'assemblage - Panneaux solaires.pdf" name="Procédure d'assemblage - Panneaux solaires.pdf" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication" ref="D14T10052-7-1" type="dfab" version="B">
+        <call file="" name="Kit 1 panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="B"/>
+        <call file="" name="Kit 1 panneau solaire droit" ref="D14T10052-7-3" suivi="oui" version="B"/>
+    </document>
+    <document chapeau="0" desription="" file="D14T10052-7-2-B Kit 1 panneau solaire gauche.xlsx" name="Kit 1 panneau solaire gauche" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication" ref="D14T10052-7-2" type="bom" version="B"/>
+    <document chapeau="0" desription="" file="D14T10052-7-3-B Kit 1 panneau solaire droit.xlsx" name="Kit 1 panneau solaire droit" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10052 - Panneaux photovoltaiques/D14T10052-7 Fabrication" ref="D14T10052-7-3" type="bom" version="B"/>
 </dfab>

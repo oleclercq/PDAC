@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10035-9-5-G7-MIR-Phoenix.pdf" export_src="D14T10035 - Pdac - Pdat/D14T10035-9 - Guides/D14T10035-9-5 - MIR" export_target="sous-ensemble" file="" name="MIR2" ref="D14T10035-9-5" sousensble="oui" version="">
- <document chapeau="oui" file="D14T10035-9-5-G7-MIR Phoenix.pdf" ref="D14T10035-9-5" name="MANUEL D’INSTALLATION RAPIDE" type="procedure" version="G7"/>
+<dfab bat_file="" check="0" date="" export="oui" export_file="D14T10035-9-5-G7-MIR-Phoenix.pdf" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10035 - Pdac - Pdat/D14T10035-9 - Guides/D14T10035-9-5 - MIR" export_target="sous-ensemble" file="" name="MIR Phoenix" prepar_path="" ref="D14T10035-9-5" sousensble="oui" tooltip="" type="element" version="" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10035 - Pdac - Pdat/D14T10035-9 - Guides/D14T10035-9-5 - MIR">
+    <document check="1" file="D14T10035-9-5-G7-MIR-Phoenix.pdf" name="Manuel d'instalation Rapide" path="." ref="D14T10035-9-5" tooltip="" type="doc" version="G7"/>
 </dfab>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="zip" export_file="D14T10081-7-H-DFAB-PDAC-PI.zip" export_src="D14T10081 - Phoenix-PI/D14T10081-7-Fabrication/export" export_target="" name="PDAC_PI" prepar_path="" ref="D14T10081-7" type="product" version="H">
+<dfab bat_file="" export="non" export_file="D14T10081-7-H-DFAB-PDAC-PI.zip" export_src="D14T10081 - Phoenix-PI/D14T10081-7-Fabrication/export" export_target="" name="PDAC_PI" prepar_path="" ref="D14T10081-7" type="product" version="H">
     <document chapeau="oui" desription="Dossier de FAB" file="D14T10081-7-2-H-DFAB-Phoenix-PI.pdf" name="DFAB-Phoenix-PI" ref="D14T10081-7" type="dfab" version="H">
         <call date="05/03/2024" desription="" name="BOM Phoenix-PI" ref="D14T10081-7-1" version="H"/>
         <call desription="" file="A Supprimer" name="Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" suivi="oui" version="E"/>

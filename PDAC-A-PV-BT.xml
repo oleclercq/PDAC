@@ -1,0 +1,18 @@
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication/remove_prepar_export.bat" export="zip" export_file="D22T10003-7-1-A1-DFAB-Phoenix-A.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication/preparExport" export_target="" name="PDAC-A-PV-BT" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication/preparExport" ref="D22T10003-7-1" type="product" version="B">
+    <document file="D22T10003-7-1-A1- DFAB-Phoenix-A.pdf" name="DFAB-Phoenix-A" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication" ref="D22T10003-7-1" type="dfab" version="A">
+        <call name="Nomenclature Phoenix-A" ref="D22T10003-7-2" suivi="oui" version="A"/>
+        <call name="Banc de test - Manuel opérateur" ref="D17T10016-9-1" suivi="non" version="C1"/>
+        <call name="Phoenix-A-Procédure_post_EMS.pdf" ref="D22T10003-7-3" suivi="oui" version="A"/>
+    </document>
+    <document file="D22T10003-7-2-B-BOM_Phoenix-A.xlsx" name="BOM" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication" ref="D22T10003-7-2" type="bom" version="B">
+        <call name="PDAx 6142.3B Kit carte Interface PV" ref="D14T10038-7-3" suivi="oui" version="E"/>
+        <call name="PDAX 6145.5A Kit corps de boitier" ref="D14T10041-7-1" suivi="oui" version="D1"/>
+        <call name="PDAX 6145.6A Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" version="C1"/>
+        <call name="PDAX 6145.7A Kit chassis intérieur PV" ref="D14T10041-7-14" suivi="oui" version="A"/>
+        <call name="PDAX 6145.8 Câble carte Interface &lt;=>  Carte BlueTooth" ref="D14T10041-7-10" suivi="oui" version="A"/>
+        <call name="Carte Bluetooth" ref="D22T10011-7-0" suivi="oui" version="B"/>
+        <call name="Manuel Guide d'installation Rapide" ref="D22T10003-9-3" suivi="oui" version="A"/>
+    </document>
+    <document file="D22T10003-7-3-A-Phoenix-A-Procédure_post_EMS.pdf" name="Procédure_post_EMS" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -7 - Fabrication" ref="D22T10003-7-3" type="procedure" version="A"/>
+    <document file="D22T10003-9-3-A2-MIR Phoenix-A.pdf" name="MIR Phoenix-A" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D22T10003 - Phoenix-A/D22T10003 -9 - Guides/D22T10003-9-3-MIR" ref="D22T10003-9-3" type="procedure" version="A2"/>
+</dfab>

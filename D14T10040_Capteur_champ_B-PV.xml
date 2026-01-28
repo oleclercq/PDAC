@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab etat="export" export="zip" export_file="D14T10040-7-2-B-Bobine-Champ-B-PV.zip" export_src="D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-ensemble" name="Capteur de Champs B-PV" ref="D14T10040" sousensble="oui">
- <document chapeau="0" description="" file="D14T10040-7-2-B-Bobine champ B.pdf" name="Capteur de champ B PV" ref="D14T10040-7-2" type="dfab" version="B">
-  <call name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" suivi="oui" version="B"/>
- </document>
- <document chapeau="0" description="" file="D14T10040-7-20-B Capteur de champ B PV.xlsx" name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" type="bom" version="B">
-  <call name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" version="I"/>
- </document>
+<dfab etat="export" export="non" export_file="D14T10040-7-2-B-Bobine-Champ-B-PV.zip" export_src="D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-ensemble" name="Capteur de Champs B-PV" prepar_path="" ref="D14T10040" sousensble="oui" type="element" version="">
+    <document chapeau="0" description="" file="D14T10040-7-2-B-Bobine champ B.pdf" name="Capteur de champ B PV" ref="D14T10040-7-2" type="dfab" version="B">
+        <call name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" suivi="oui" version="B"/>
+    </document>
+    <document chapeau="0" description="" file="D14T10040-7-20-B Capteur de champ B PV.xlsx" name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" type="bom" version="B">
+        <call name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" version="I"/>
+    </document>
 </dfab>

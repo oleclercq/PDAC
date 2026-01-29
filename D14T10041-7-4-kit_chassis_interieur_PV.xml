@@ -1,17 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab bat_file="" export="non" export_file="D14T10041-7-4-C-DFAB-Kit-Chassis-Interieur-PV.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV/export" export_target="sous-ensemble" name="Chassis interieur PV" prepar_path="" ref="D14T10041-7-4" sousensble="oui" type="element" version="">
-    <document chapeau="0" date="20/03/2020" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur .pdf" name="Procédure d'assemblage - Chassis Interieur" ref="D14T10041-7-8" type="dfab" version="B">
-        <call file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur PV" ref="D14T10041-7-4" suivi="oui" version="C"/>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV/remove_tmp_export.bat" check="0" date="" export="oui" export_file="D14T10041-7-8-B1-DFAB-Kit-Chassis-Interieur PV.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV/export" export_target="sous-ensemble" name="Chassis interieur PV" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV/tmpExport" ref="D14T10041-7-4" sousensble="oui" tooltip="" type="element" version="" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV">
+    <document chapeau="0" check="1" date="20/03/2020" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-8-B1-Procédure d'assemblage - Chassis Interieur PV.pdf" name="DFAB-Assemblage - Chassis Interieur" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV" ref="D14T10041-7-8" tooltip="" type="dfab" version="B1">
+        <call date="" file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur PV" ref="D14T10041-7-4" suivi="oui" tooltip="" version="C1"/>
     </document>
-    <document box="oui" chapeau="0" date="27/04/2020" desription="D14T10041-7-4-C Kit chassis interieur PV.xlsx" file="D14T10041-7-4-C Kit chassis interieur PV.xlsx" name="BOM Kit chassis interieur PV" ref="D14T10041-7-4" type="bom" version="C">
+    <document box="oui" chapeau="0" check="1" date="27/04/2020" desription="D14T10041-7-4-C Kit chassis interieur PV.xlsx" file="D14T10041-7-4-C1 Kit chassis interieur PV.xlsx" name="BOM Kit chassis interieur PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-4-Kit chassis interieur-PV" ref="D14T10041-7-4" tooltip="" type="bom" version="C1">
         <call desription="" name="Kit carte UC/AFF, LED (1-Série1)" ref="D14T10036-7-3" suivi="oui" version="E"/>
-        <call desription="" name="Kit capteur champ E" ref="D14T10039-7-3" suivi="oui" version="C"/>
-        <call desription="" file="" name="Panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" version="A"/>
-        <call desription="" file="" name="Panneau solaire Droit" ref="D14T10052-7-3" suivi="oui" version="A"/>
+        <call date="" desription="" name="Kit capteur champ E" ref="D14T10039-7-4" suivi="oui" tooltip="" version="D1"/>
+        <call date="" desription="" file="" name="Panneau solaire gauche" ref="D14T10052-7-2" suivi="oui" tooltip="" version="B"/>
+        <call date="" desription="" file="" name="Panneau solaire Droit" ref="D14T10052-7-3" suivi="oui" tooltip="" version="B"/>
         <call desription="" name="Chassis intérieur ABS-PC" ref="D14T10046-3-1" version="B"/>
         <call desription="" name="Cpt de Champ B" ref="D14T10040-7-2" suivi="oui" version="B"/>
-        <call file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" version="F"/>
-        <call desription="" file="" name="Sérigraphie face avant" ref="D14T10053-7-6" suivi="oui" version="F0"/>
+        <call date="" file="" name="Masque av PVC sérig carte UC/AFF" ref="D14T10053-7-1" suivi="oui" tooltip="" version="F0"/>
     </document>
 </dfab>

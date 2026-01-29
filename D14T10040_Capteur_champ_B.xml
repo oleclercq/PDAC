@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<dfab bat_file="" etat="export" export="non" export_file="D14T10040-7-1-I-Bobine-Champ-B.zip" export_src="D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-ensemble" name="Capteur de Champs B" prepar_path="" ref="D14T10040-7" sousensble="oui" type="element" version="">
+<dfab bat_file="" check="0" date="" etat="export" export="oui" export_file="D14T10040-7-1-I-Bobine-Champ-B.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10040 - Capteur champ B/D14T10040-7-Fabrication/export" export_target="sous-ensemble" name="Capteur de Champs B NON-PV" prepar_path="" ref="D14T10040-7" sousensble="oui" tooltip="" type="element" version="" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10040 - Capteur champ B/D14T10040-7-Fabrication">
     <document chapeau="0" description="" file="D14T10040-7-1-I-Bobine champ B.pdf" name="Capteur de champ B" ref="D14T10040-7-1" type="dfab" version="I"/>
-    <document chapeau="0" description="" file="D14T10040-7-20-B Capteur de champ B PV.xlsx" name="BOM Capteur de Champs B PV" ref="D14T10040-7-20" type="bom" version="B">
+    <document chapeau="0" check="0" date="" description="" file="D14T10040-7-20-B Capteur de champ B PV.xlsx" name="BOM Capteur de Champs B PV" path="/" ref="D14T10040-7-10" tooltip="" type="bom" version="B">
         <call name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" version="I"/>
     </document>
 </dfab>

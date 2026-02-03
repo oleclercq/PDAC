@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab export="non" export_file="D14T10041-7-3-C1-Chassis-Interieur-NON-PV.zip" export_src="D14T10041 - Sous ensembles/D14T10041-7-3-D-Kit chassis interieur-NON_PV/export" export_target="sous-ensemble" name="Chassis interieur NON PV" prepar_path="" ref="D14T10041-7-3" sousensble="oui" type="element" version="">
-    <document chapeau="0" date="23/07/2018" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur .pdf" name="Procédure d'assemblage - Chassis Interieur" path="/" ref="D14T10041-7-7" type="dfab" version="C">
-        <call file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" version="C"/>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV/remove_tmp_export.bat" check="0" date="" export="oui" export_file="D14T10041-7-7-C1-DFAB-Kit-Chassis Interieur .zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV/export" export_target="sous-ensemble" name="Kit Chassis interieur NON PV" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV/tmpExport" ref="D14T10041-7-7" sousensble="oui" tooltip="" type="element" version="" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV">
+    <document chapeau="0" check="1" date="23/07/2018" desription="D14T10041-7-7-D Procédure d'assemblage - Chassis Interieur.pdf" file="D14T10041-7-7-C1-Procédure d'assemblage - Chassis Interieur .pdf" name="Procédure d'assemblage - Chassis Interieur" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV" ref="D14T10041-7-7" tooltip="" type="dfab" version="C1">
+        <call date="" file="" infobulle="Une version Superieur est en cours" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" tooltip="" version="C2"/>
     </document>
-    <document chapeau="0" date="09/12/2020" desription="" file="D14T10041-7-3-D  Kit chassis interieur_NON_PV.xlsx" name="BOM Châssis intérieur NON PV" ref="D14T10041-7-3" type="bom" version="C1">
+    <document chapeau="0" check="1" date="09/12/2020" desription="" file="D14T10041-7-3-C2  Kit chassis interieur_NON_PV.xlsx" name="BOM Châssis intérieur NON PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-3-Kit chassis interieur-NON_PV" ref="D14T10041-7-3" tooltip="" type="bom" version="C2">
         <call file="" name="Kit carte UC/AFF, LED" ref="D14T10036-7-3" suivi="oui" version="E"/>
-        <call file="" infobulle="Pointe sur une BOM" name="Kit capteur champ E" ref="D14T10039-7-3" suivi="oui" version="C"/>
+        <call date="" file="" infobulle="Pointe sur une BOM" name="Kit capteur champ E" ref="D14T10039-7-4" suivi="oui" tooltip="" version="D1"/>
         <call desription="" file="" name="Chassis intérieur ABS-PC" ref="D14T10046-3-1" suivi="oui" version="B"/>
         <call file="" name="Capteur de champ B" ref="D14T10040-7-1" suivi="oui" version="I"/>
-        <call file="" name="Masque - Face Avant" ref="D14T10053-7-1" suivi="oui" version="F"/>
-        <call file="" name="Sérigraphie - Face Avant " ref="D14T10053-7-6" suivi="oui" version="F0"/>
+        <call date="" file="" name="Masque - Face Avant" ref="D14T10053-7-1" suivi="oui" tooltip="" version="F0"/>
+        <call date="" file="" name="Sérigraphie - Face Avant " ref="D14T10053-7-6" suivi="oui" tooltip="" version="F0"/>
     </document>
 </dfab>

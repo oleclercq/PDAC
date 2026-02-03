@@ -1,25 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab bat_file="" export="non" export_file="D14T10084-7-B3-DFAB-PDAC-PI-R.zip" export_src="D14T10084 - Phoenix-PI-R/D14T10084-7 - Fabrication/export" export_target="" name="PDAC_PI-R" prepar_path="" ref="D14T10084-7" type="product" version="C">
-    <document chapeau="oui" desription="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" file="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" name="DFAB-Phoenix-PI-R" ref="D14T10084-7-2" type="dfab" version="B3">
-        <call desription="" name="BOM Phoenix-PI-R" ref="D14T10084-7-1" suivi="oui" version="B2"/>
-        <call desription="" name="Phoenix - Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>
-        <call desription="" file="" name="Phoenix - Procédure d'assemblage - Châssis Intérieur" ref="D14T10041-7-7" suivi="oui" version="C"/>
-        <call desription="" file="" name="Procédure d'assemblage - Support Pile" ref="D14T10041-7-9" suivi="oui" version="B"/>
-        <call desription="" file="" name="Kit carte interface PI" ref="D14T10038-7-4" suivi="oui" version="F"/>
-        <call desription="" file="" name="Kit Carte radio IOT" ref="D18T10004-7-4" suivi="oui" version="B"/>
+<dfab bat_file="" check="0" date="" export="non" export_file="D14T10084-7-B3-DFAB-PDAC-PI-R.zip" export_src="D14T10084 - Phoenix-PI-R/D14T10084-7 - Fabrication/export" export_target="" name="PDAC_PI-R" prepar_path="" ref="D14T10084-7" tooltip="" type="product" version="C1" workingdir="">
+    <document chapeau="oui" check="1" date="" desription="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage" file="D14T10084-7-2-B3 Phoenix-PI-R - Procédure d'assemblage.pdf" name="DFAB-Phoenix-PI-R" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10084 - Phoenix-PI-R/D14T10084-7 - Fabrication" ref="D14T10084-7-2" tooltip="Mettre à jour Photo avec bonne étiquette Produit" type="dfab" version="C1">
+        <call date="" desription="" name="BOM Phoenix-PI-R" ref="D14T10084-7-1" suivi="oui" tooltip="" version="C"/>
         <call desription="" file="" name="Façonnage charnière PI" ref="D14T10041-7-11" suivi="oui" version="A"/>
         <call desription="" file="" name="Banc de test - Manuel d'installation et d'utilisation" ref="D17T10016-9-1" suivi="non" version="B"/>
-        <call desription="" file="" name="Manuel d’Installation Rapide" ref="D14T10035-9-5" suivi="oui" version="G"/>
-        <call desription="" file="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10083-7-3" suivi="oui" version="A"/>
+        <call date="" desription="" file="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10084-7-3" suivi="oui" tooltip="" version="A"/>
     </document>
-    <document chapeau="0" desription="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" file="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" name="BOM Phoenix PI-R" ref="D14T10084-7-1" type="bom" version="B">
-        <call file="" name="Kit carte Interface PI" ref="D14T10038-7-4" suivi="oui" version="E"/>
-        <call file="" name="Kit corps de boitier" ref="D14T10041-7-1" suivi="oui" version="D"/>
-        <call file="" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" version="C"/>
-        <call file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-3" suivi="oui" version="C"/>
-        <call file="" name="Kit support pile câblé" ref="D14T10041-7-5" suivi="oui" version="A"/>
-        <call file="" name="Kit Carte radio IOT" ref="D18T10004-7-4" suivi="oui" version="B"/>
+    <document chapeau="0" check="1" date="" desription="D14T10084-7-1-B2 Phoenix-PI-R.xlsx" file="D14T10084-7-1-C-BOM-Phoenix-PI-R.xlsx" name="BOM Phoenix PI-R" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10084 - Phoenix-PI-R/D14T10084-7 - Fabrication" ref="D14T10084-7-1" tooltip="Ajouter etiquettes et Ref Ruban" type="bom" version="C">
+        <call date="" file="" name="Kit carte Interface PI" ref="D14T10038-7-4" suivi="oui" tooltip="" version="F"/>
+        <call date="" file="" name="Kit corps de boitier" ref="D14T10041-7-6" suivi="oui" tooltip="" version="E1"/>
+        <call date="" file="" name="Kit couvercle boitier" ref="D14T10041-7-2" suivi="oui" tooltip="" version="C1"/>
+        <call date="" file="" name="Kit chassis intérieur NON PV" ref="D14T10041-7-7" suivi="oui" tooltip="" version="C1"/>
+        <call date="" file="" name="Kit support pile câblé" ref="D14T10041-7-9" suivi="oui" tooltip="" version="B1"/>
+        <call date="" file="" name="Kit Carte radio IOT" ref="D18T00004-7" suivi="oui" tooltip="" version="C1"/>
+        <call date="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" tooltip="" version="A"/>
+		<call date="" name="Phoenix Manuel d'installation Rapide" ref="D14T10035-9-5" suivi="oui" tooltip="" version="G7"/>
     </document>
-    <document chapeau="0" date="11/03/2022" desription="D14T10083-7-3-B-Phoenix-EX-Actions_controles_Post_Test_EMS.pdf" file="D14T10084-7-3-A-Phoenix-PI_R - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10083-7-3" type="procedure" version="B2"/>
+    <document chapeau="0" check="1" date="11/03/2022" desription="D14T10083-7-3-B-Phoenix-EX-Actions_controles_Post_Test_EMS.pdf" file="D14T10084-7-3-A-Phoenix-PI_R - Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" path="." ref="D14T10084-7-3" tooltip="" type="procedure" version="A"/>
 </dfab>

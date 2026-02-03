@@ -1,20 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE myXmlBOM>
-<dfab bat_file="" export="non" export_file="D14T10082-7-G-DFAB-PDAC-PV.zip" export_src="D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/export" export_target="" name="PDAC_PV" prepar_path="" ref="D14T10082-7" type="product" version="G">
-    <document chapeau="oui" date="20/03/2020" desription="D14T10082-7-G-FAB-Phoenix-PV.pdf" file="D14T10082-7-G-FAB-Phoenix-PV.pdf" name="DFAB-Phoenix-PV" ref="D14T10082-7" type="dfab" version="G">
-        <call desription="" name="BOM Phoenix-PV" ref="D14T10082-7-1" suivi="oui" version="G"/>
-        <call desription="" name="Phoenix - Procédure d'assemblage – Corps Boitier" ref="D14T10041-7-6" version="E"/>
-        <call desription="" file="" name="Phoenix - Procédure d'assemblage -&#xa;Châssis Intérieur PV" ref="D14T10041-7-8" suivi="oui" version="B"/>
+<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/remove_tmp_export.bat" check="0" date="" export="oui" export_file="D14T10082-7-G1-DFAB-PDAC-PV.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/export" export_target="" name="PDAC_PV" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication/tmpExport" ref="D14T10082-7" tooltip="" type="product" version="G1" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication">
+    <document chapeau="oui" check="1" date="20/03/2020" desription="D14T10082-7-G-FAB-Phoenix-PV.pdf" file="D14T10082-7-G1-FAB-Phoenix-PV.pdf" name="DFAB-Phoenix-PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication" ref="D14T10082-7" tooltip="" type="dfab" version="G1">
+        <call date="" desription="" name="BOM Phoenix-PV" ref="D14T10082-7-1" suivi="oui" tooltip="" version="G"/>
         <call desription="" file="" name="Actions_contrôles_Post_Test_EMS" ref="D14T10082-7-3" suivi="oui" version="A"/>
-        <call desription="" file="" name="Banc de test - Manuel d'opérateur" ref="D17T10016-9-1" suivi="non" version="A"/>
+        <call date="" desription="" file="" name="Banc de test - Manuel d'opérateur" ref="D17T10016-9-1" suivi="non" tooltip="" version="D"/>
     </document>
-    <document date="" desription="Nomenclature" file="D14T10082-7-1-G -BOM-Phoenix-PV.xlsx" name="BOM-Phoenix-PV" ref="D14T10082-7-1" type="bom" version="G">
+    <document check="1" date="30/01/2026" desription="Nomenclature" file="D14T10082-7-1-G-BOM-Phoenix-PV.xlsx" name="BOM-Phoenix-PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication" ref="D14T10082-7-1" tooltip="" type="bom" version="G">
         <call desription="" file="" name="Kit carte Interface (4-Pile)" ref="D14T10038-7-3" sousensemble="kit_carte_interface.xml" suivi="oui" version="F"/>
-        <call desription="" name="Kit corps de boitier" ref="D14T10041-7-1" sousensemble="kit_boitier_corps.xml" version="D1"/>
+        <call date="" desription="" name="Kit corps de boitier" ref="D14T10041-7-6" sousensemble="kit_boitier_corps.xml" suivi="oui" tooltip="" version="E1"/>
         <call desription="" name="Kit couvercle boitier" ref="D14T10041-7-2" sousensemble="kit_boitier_couvercle.xml" version="C1"/>
-        <call desription="" file="" name="Kit Chassis intérieur PV" ref="D14T10041-7-4" sousensemble="kit_chassis_interieur.xml" suivi="oui" version="C"/>
+        <call date="" desription="" file="" name="Kit Chassis intérieur PV" ref="D14T10041-7-8" sousensemble="kit_chassis_interieur.xml" suivi="oui" tooltip="" version="B1"/>
         <call desription="" infobulle="A integrer dans la bom" name="Phoenix Manuel d'installation Rapide" ref="D14T10035-9-5" version="G7"/>
         <call document="Nom" file="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" version="A"/>
     </document>
-    <document date="14/03/2022" desription="" file="D14T10082-7-3-A-Phoenix-PV-Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" ref="D14T10082-7-3" type="procedure" version="A"/>
+    <document check="1" date="14/03/2022" desription="" file="D14T10082-7-3-A-Phoenix-PV-Actions_controles_Post_Test_EMS.pdf" name="Actions_controles_Post_Test_EMS" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication" ref="D14T10082-7-3" tooltip="" type="procedure" version="A"/>
 </dfab>

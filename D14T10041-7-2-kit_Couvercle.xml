@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<!DOCTYPE myXmlBOM>
-<dfab bat_file="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-2-Kit couvercle boitier/remove_tmp_export.bat" check="0" date="" export="oui" export_file="D14T10041-7-2-C1 Kit couvercle boitier.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-2-Kit couvercle boitier/tmpExport" export_target="sous-ensemble" name="Kit Couvercle" prepar_path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-2-Kit couvercle boitier/tmpExport" ref="D14T10041-7-2" sousensble="oui" tooltip="" type="element" version="" workingdir="">
-    <document chapeau="0" check="1" date="09/12/2020" desription="" file="D14T10041-7-2-C1 Kit couvercle boitier.xlsx" name="BOM  Kit Couvercle Boitier" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10041 - Sous ensembles/D14T10041-7-2-Kit couvercle boitier" ref="D14T10041-7-2" tooltip="" type="bom" version="C1">
-        <call file="" name="Couvercle boitier PCK" ref="D14T10043-3-1" suivi="oui" version="C"/>
-        <call file="" name="Vis à gorge INOX" ref="D15T10151-7" suivi="oui" version="A"/>
-        <call desription="" file="" name="Vignette haute logo couvercle" ref="D14T10053-7-2" suivi="oui" version="A"/>
-    </document>
-</dfab>

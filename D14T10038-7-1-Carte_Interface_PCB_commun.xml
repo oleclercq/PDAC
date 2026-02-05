@@ -1,5 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<dfab bat_file="" check="0" date="" export="oui" export_file="D14T10038-7-1-C-Circuit-imprime.zip" export_src="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-PCB_commun/export" export_target="sous-ensemble" name="Carte Interface PCB Commun" prepar_path="" ref="D14T10038-7-1" sousensble="oui" tooltip="" type="element" version="C" workingdir="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10038 - Carte Interface/D14T10038-7-Fabrication/D14T10038-7-PCB_commun">
-    <document chapeau="0" check="1" date="" desription="D14T10038-7-1-C-Circuit imprime.zip" file="D14T10038-7-1-C-Circuit imprime.zip" name="PCB Carte Interface" path="/" ref="D14T10038-7-1" tooltip="" type="plan" version="C"/>
-    <document chapeau="0" check="1" date="" desription="D14T10038-7-2-C-Plan d'Equipement.zip" file="D14T10038-7-2-C-Plan d'Equipement.zip" name="Plan d'Equipement" path="/" ref="D14T10038-7-2" tooltip="" type="plan" version="C"/>
-</dfab>

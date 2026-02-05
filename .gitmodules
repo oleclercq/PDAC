@@ -1,0 +1,3 @@
+[submodule "sousEnsemble"]
+	path = sousEnsemble
+	url = git@github.com:oleclercq/PDAC-SousEnsemble.git

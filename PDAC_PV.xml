@@ -7,9 +7,9 @@
         <call date="" desription="" file="" name="Banc de test - Manuel d'opérateur" ref="D17T10016-9-1" suivi="non" tooltip="" version="D"/>
     </document>
     <document check="1" date="30/01/2026" desription="Nomenclature" file="D14T10082-7-1-G-BOM-Phoenix-PV.xlsx" name="BOM-Phoenix-PV" path="N:/M32 - Innovation/Documents prives/_PRODUITS/GAMME HTA/D14T10035 - PDAC &amp; PDAT/_D14T10035/D14T10082 - Phoenix-PV/D14T10082-7 - Fabrication" ref="D14T10082-7-1" tooltip="" type="bom" version="G">
-        <call desription="" file="" name="Kit carte Interface (4-Pile)" ref="D14T10038-7-3" sousensemble="kit_carte_interface.xml" suivi="oui" version="F"/>
+        <call date="" desription="" file="" name="Kit carte Interface (3-Solaire)" ref="D14T10038-7-3" sousensemble="kit_carte_interface.xml" suivi="oui" tooltip="" version="F"/>
         <call date="" desription="" name="Kit corps de boitier" ref="D14T10041-7-6" sousensemble="kit_boitier_corps.xml" suivi="oui" tooltip="" version="E1"/>
-        <call desription="" name="Kit couvercle boitier" ref="D14T10041-7-2" sousensemble="kit_boitier_couvercle.xml" version="C1"/>
+        <call date="" desription="" name="Kit couvercle boitier" ref="D14T10041-7-2" sousensemble="kit_boitier_couvercle.xml" suivi="oui" tooltip="" version="C1"/>
         <call date="" desription="" file="" name="Kit Chassis intérieur PV" ref="D14T10041-7-8" sousensemble="kit_chassis_interieur.xml" suivi="oui" tooltip="" version="B1"/>
         <call desription="" infobulle="A integrer dans la bom" name="Phoenix Manuel d'installation Rapide" ref="D14T10035-9-5" version="G7"/>
         <call document="Nom" file="" name="Câble carte Interface &lt;=> UC Phoenix" ref="D14T10041-7-10" suivi="oui" version="A"/>
